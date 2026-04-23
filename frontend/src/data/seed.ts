@@ -1,0 +1,192 @@
+export const projectNew = {
+  deal_id: 'project-new',
+  deal_name: 'Project NEW',
+  sector: 'hard_fm',
+  geography: 'UK',
+  currency: 'GBP',
+  currency_unit: 'millions',
+  fiscal_year_end: 'Dec',
+  ownership: 'Sponsor Owned',
+  ev: { equity: 59, earn_out: 13.7 },
+  financials: {
+    period_label: 'FY25A',
+    '2023': { revenue: null, gross_profit: null, ebitda: null, central_overheads: null, capex: null },
+    '2024': { revenue: null, gross_profit: null, ebitda: null, central_overheads: null, capex: null },
+    '2025': { revenue: 65, gross_profit: 21, ebitda: 9.3, central_overheads: 12, capex: 0.4 },
+    ltm:    { revenue: null, gross_profit: null, ebitda: null, central_overheads: null, capex: null },
+  },
+  derived: {
+    revenue_cagr_pct: 6,
+    ebitda_cagr_pct: 16,
+    gross_margin_pct:      { '2023': null, '2024': null, '2025': 32, ltm: null },
+    ebitda_margin_pct:     { '2023': null, '2024': null, '2025': 14, ltm: null },
+    central_overheads_pct: { '2023': null, '2024': null, '2025': 18, ltm: null },
+  },
+  operational: {
+    revenue_mix: { hard_pct: 100, soft_pct: 0 },
+    key_services: [
+      { service: 'BMS', pct: 63 },
+      { service: 'Electrical', pct: 18 },
+      { service: 'Mechanical', pct: 13 },
+      { service: 'Fit-out', pct: 6 },
+    ],
+    revenue_model: { maintenance_pct: 31, installation_pct: 69, contracted_pct: null, reoccurring_pct: null, projects_pct: null },
+    route_to_market: { subcontract_pct: 41, facility_management_pct: 12, end_client_pct: 47 },
+    self_delivered_pct: 46,
+  },
+  customer_profile: {
+    total_customers: null,
+    concentration: { top_1_pct: 9, top_5_pct: 35, top_10_pct: 50 },
+    avg_relationship_years: null,
+    end_market_split: {
+      Retail: 30, Offices: 19, Airports: 12,
+      Healthcare: 7, Industrial: 7, Education: 5, Other: 21,
+    },
+    retention: { grr_pct: null, nrr_pct: null },
+    direct_staff_churn_pct: null,
+  },
+  market: {
+    market_growth_rate_pct: 4.0,
+    market_position: null,
+    nps_score: null,
+  },
+}
+
+export const creditScore = {
+  deal_id: 'project-new',
+  config_snapshot: { sector: 'hard_fm', version: '2026-Q1' },
+  overall_score: 67,
+  overall_rating: 'B+',
+  hard_floor_checks: [
+    { metric: 'Customer concentration (Top 5)', value: '35%', threshold: '< 60%', status: 'PASS' },
+    { metric: 'Contracted revenue %', value: 'n/a', threshold: '> 15%', status: 'N/A' },
+    { metric: 'Self-delivered %', value: '46%', threshold: '> 30%', status: 'PASS' },
+  ],
+  pillars: {
+    financials: {
+      score: 72,
+      weight: 0.40,
+      signals: [
+        { metric: 'Revenue CAGR vs market', value: '+2.0pp', benchmark: '≥ 4.0%', delta: 'up', score: 82, confidence: 'high' },
+        { metric: 'EBITDA CAGR', value: '16%', benchmark: '—', delta: 'neutral', score: 80, confidence: 'high' },
+        { metric: 'EBITDA margin', value: '14%', benchmark: '≥ 12%', delta: 'up', score: 68, confidence: 'high' },
+        { metric: 'Gross margin', value: '32%', benchmark: '≥ 28%', delta: 'up', score: 75, confidence: 'high' },
+        { metric: 'Central overheads % rev', value: '18%', benchmark: '< 20%', delta: 'up', score: 68, confidence: 'high' },
+        { metric: 'OCF margin', value: '—', benchmark: '≥ 6%', delta: 'neutral', score: null, confidence: 'low' },
+        { metric: 'FCF margin', value: '—', benchmark: '≥ 3%', delta: 'neutral', score: null, confidence: 'low' },
+      ],
+    },
+    market: {
+      score: 58,
+      weight: 0.30,
+      signals: [
+        { metric: 'Revenue model quality', value: '31% maint', benchmark: '≥ 15% contracted', delta: 'up', score: 55, confidence: 'high' },
+        { metric: 'Customer concentration', value: '35% top 5', benchmark: '< 60%', delta: 'up', score: 70, confidence: 'high' },
+        { metric: 'Self-delivery %', value: '46%', benchmark: '≥ 30%', delta: 'up', score: 68, confidence: 'high' },
+        { metric: 'End-market diversification', value: '7 sectors', benchmark: '—', delta: 'neutral', score: 65, confidence: 'high' },
+        { metric: 'Market growth rate', value: '4.0%', benchmark: '≥ 4.0%', delta: 'neutral', score: 60, confidence: 'low' },
+        { metric: 'Customer retention GRR', value: '—', benchmark: '≥ 85%', delta: 'neutral', score: null, confidence: 'low' },
+      ],
+    },
+    esg:     { score: null, weight: 0.10, stub: true },
+    cyber:   { score: null, weight: 0.10, stub: true },
+    ai_risk: { score: null, weight: 0.10, stub: true },
+  },
+}
+
+export const flags = [
+  { text: 'Revenue model: 69% installation — lumpy revenue risk. Contracted revenue threshold (15%) not confirmed.' },
+  { text: 'OCF and FCF not extracted — awaiting full DD pack from Megan.' },
+  { text: 'Market growth rate sourced externally — confidence Low. Verify with Ares internal view.' },
+  { text: 'Customer GRR/NRR not available for Project NEW — BMSI benchmark (90% GRR) used as sector reference.' },
+]
+
+export const comparables = [
+  {
+    id: 'bmsi', name: 'BMSI', fy: 'FY25A (Dec)',
+    ev: '£36m + £5.7m EO', ownership: 'Primary buyout – owner managed',
+    revenue: 36.5, gross_profit: 11.3, ebitda: 3.3, central_overheads: 8.0, capex: 0.2,
+    gross_margin: 31, ebitda_margin: 9, overheads_pct: 22,
+    revenue_cagr: 7.1, ebitda_cagr: 8.4,
+    revenue_mix: '100% Hard',
+    contracted_pct: 20, self_delivered_pct: 72,
+    route_end_client: 27,
+    top1: 7, top5: 26, top10: 41,
+    avg_relationship: '>5yr',
+    grr: 90, nrr: 101.7, staff_churn: 12,
+  },
+  {
+    id: 'econwise', name: 'EconWise', fy: 'FY25A (Jul)',
+    ev: '£5m + £2m EO', ownership: 'Primary buyout – owner managed',
+    revenue: 4.7, gross_profit: 2.4, ebitda: 1.5, central_overheads: 0.9, capex: 0,
+    gross_margin: 45, ebitda_margin: 29, overheads_pct: 20,
+    revenue_cagr: 39.8, ebitda_cagr: null,
+    revenue_mix: '100% Hard',
+    contracted_pct: null, self_delivered_pct: null,
+    route_end_client: null,
+    top1: null, top5: null, top10: null,
+    avg_relationship: null,
+    grr: null, nrr: null, staff_churn: null,
+  },
+  {
+    id: 'oak', name: 'Oak Electrical', fy: 'FY26A (Jan)',
+    ev: '£18m + £6m EO', ownership: 'Primary buyout – owner managed',
+    revenue: 23.8, gross_profit: 7.6, ebitda: 4.1, central_overheads: 3.6, capex: 0.2,
+    gross_margin: 32, ebitda_margin: 17, overheads_pct: 15,
+    revenue_cagr: 6, ebitda_cagr: 11.8,
+    revenue_mix: '100% Hard',
+    contracted_pct: null, self_delivered_pct: 0,
+    route_end_client: 86,
+    top1: 26, top5: 97, top10: null,
+    avg_relationship: '11yr',
+    grr: null, nrr: null, staff_churn: null,
+  },
+]
+
+export const deals = [
+  {
+    id: 'project-new',
+    name: 'Project NEW',
+    sector: 'Hard FM',
+    ev: '£72.7m',
+    rating: 'B+',
+    status: 'IC Prep',
+    owner: 'Megan de Jager',
+    updated: '24 Mar 2026',
+  },
+  {
+    id: 'imo-car-wash',
+    name: 'IMO Car Wash',
+    sector: 'Auto Services',
+    ev: 'TBD',
+    rating: null,
+    status: 'DD',
+    owner: 'Dale Parr',
+    updated: '24 Mar 2026',
+  },
+]
+
+export const sectorConfig = {
+  sector: 'hard_fm',
+  version: '2026-Q1',
+  weights: { financials: 40, market: 30, esg: 10, cyber: 10, ai_risk: 10 },
+  thresholds: {
+    max_customer_concentration_top5_pct: 60,
+    min_contracted_revenue_pct: 15,
+    max_leverage_x: 4.0,
+    min_self_delivered_pct: 30,
+    min_revenue_cagr_pct: 4.0,
+    min_ebitda_margin_pct: 12,
+    min_gross_margin_pct: 28,
+    min_ocf_margin_pct: 6,
+    min_fcf_margin_pct: 3,
+    min_grr_pct: 85,
+    max_staff_churn_pct: 20,
+  },
+  benchmarks: {
+    market_growth_rate_pct: 4.0,
+    sector_ebitda_median_pct: 15,
+    sector_gross_margin_median: 32,
+    sector_revenue_cagr_pct: 6,
+  },
+}

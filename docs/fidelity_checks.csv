@@ -1,0 +1,53 @@
+#,Check Name,Stated,Derived,Delta %,Tolerance %,Status,Note
+1,LTM EBITDA margin,31.00%,31.37%,1.190,0.5,WARN,EBITDA 67.6m / Revenue 215.5m = 31.4%
+2,EBITDA margin 1999A,34.70%,34.69%,0.040,0.6,PASS,24.8m / 71.5m
+3,EBITDA margin 2000A,38.90%,38.96%,0.170,0.6,PASS,28.6m / 73.4m
+4,EBITDA margin 2001A,39.20%,39.21%,0.030,0.6,PASS,30.9m / 78.8m
+5,EBITDA margin 2002A,39.90%,39.87%,0.070,0.6,PASS,31.1m / 78.0m
+6,EBITDA margin 2003A,42.90%,42.89%,0.030,0.6,PASS,38.9m / 90.7m
+7,EBITDA margin 2004A,42.00%,42.00%,0.010,0.6,PASS,37.3m / 88.8m
+8,EBITDA margin 2005A,42.10%,42.11%,0.010,0.6,PASS,40.0m / 95.0m
+9,EBITDA margin 2006A,39.20%,39.29%,0.240,0.6,PASS,38.9m / 99.0m
+10,EBITDA margin 2007A,37.80%,37.70%,0.260,0.6,PASS,37.1m / 98.4m
+11,EBITDA margin 2008A,34.70%,34.75%,0.150,0.6,PASS,37.6m / 108.2m
+12,EBITDA margin 2009A,30.80%,30.84%,0.140,0.6,PASS,35.1m / 113.8m
+13,EBITDA margin 2010A,29.90%,29.89%,0.030,0.6,PASS,33.0m / 110.4m
+14,EBITDA margin 2011A,34.50%,34.52%,0.050,0.6,PASS,40.8m / 118.2m
+15,EBITDA margin 2019A,26.20%,26.22%,0.070,0.6,PASS,43.0m / 164.0m
+16,EBITDA margin 2020A,23.90%,23.94%,0.180,0.6,PASS,34.0m / 142.0m
+17,EBITDA margin 2021A,30.60%,30.59%,0.040,0.6,PASS,52.0m / 170.0m
+18,EBITDA margin 2022A,32.00%,32.04%,0.140,0.6,PASS,58.0m / 181.0m
+19,EBITDA margin 2023A,30.40%,30.39%,0.040,0.6,PASS,55.0m / 181.0m
+20,EBITDA margin 2024A,30.60%,30.64%,0.130,0.6,PASS,59.5m / 194.2m
+21,EBITDA margin 2025O,29.80%,29.83%,0.100,0.6,PASS,64.7m / 216.9m
+22,FY25O EBITDA margin,29.80%,29.83%,0.100,0.5,PASS,64.7m / 216.9m = 29.8%
+23,Revenue CAGR FY22A–LTM Jun-25,7.30%,7.23%,0.990,1.0,PASS,(215.5/181.0)^(1/2.5)-1 = 7.23%. Period: FY22A(Dec) → LTM Jun-25 = 2.5yrs
+24,EBITDA CAGR FY22A–LTM Jun-25,5.30%,6.32%,19.210,1.0,FAIL,SOURCE DISCREPANCY: derived 6.3% vs stated ~5.3%. Using LTM EBITDA €67.6m (slide 6 actuals) and FY22A €58.0m over 2.5yrs. No combination of stated figures reconciles to ~5.3%. Likely: stated CAGR uses a different base (FY21A €52m): 7.8% (3.5yrs from FY21A). Flag for analyst review — do not use stated 5.3% for IC model.
+25,RPW CAGR FY22A–LTM Jun-25,10.90%,10.86%,0.330,1.0,PASS,(8.8/6.8)^(1/2.5)-1 = 10.9%
+26,Revenue/site 2002A,99.80€k,99.87€k,0.070,0.5,PASS,78.0m / 781 sites * 1000 = 99.9€k
+27,Revenue/site 2003A,114.80€k,114.81€k,0.010,0.5,PASS,90.7m / 790 sites * 1000 = 114.8€k
+28,Revenue/site 2004A,110.60€k,110.59€k,0.010,0.5,PASS,88.8m / 803 sites * 1000 = 110.6€k
+29,Revenue/site 2005A,114.90€k,114.87€k,0.020,0.5,PASS,95.0m / 827 sites * 1000 = 114.9€k
+30,Revenue/site 2006A,116.00€k,115.93€k,0.060,0.5,PASS,99.0m / 854 sites * 1000 = 115.9€k
+31,Revenue/site 2007A,110.60€k,110.69€k,0.080,0.5,PASS,98.4m / 889 sites * 1000 = 110.7€k
+32,Revenue/site 2008A,118.10€k,118.12€k,0.020,0.5,PASS,108.2m / 916 sites * 1000 = 118.1€k
+33,Revenue/site 2009A,125.90€k,125.88€k,0.010,0.5,PASS,113.8m / 904 sites * 1000 = 125.9€k
+34,Revenue/site 2010A,124.10€k,124.18€k,0.070,0.5,PASS,110.4m / 889 sites * 1000 = 124.2€k
+35,Revenue/site 2011A,138.10€k,138.08€k,0.010,0.5,PASS,118.2m / 856 sites * 1000 = 138.1€k
+36,Revenue/site 2019A,219.30€k,219.25€k,0.020,0.5,PASS,164.0m / 748 sites * 1000 = 219.3€k
+37,Revenue/site 2020A,192.90€k,192.93€k,0.020,0.5,PASS,142.0m / 736 sites * 1000 = 192.9€k
+38,Revenue/site 2021A,233.50€k,233.52€k,0.010,0.5,PASS,170.0m / 728 sites * 1000 = 233.5€k
+39,Revenue/site 2022A,251.00€k,251.04€k,0.020,0.5,PASS,181.0m / 721 sites * 1000 = 251.0€k
+40,Revenue/site 2023A,252.40€k,252.44€k,0.020,0.5,PASS,181.0m / 717 sites * 1000 = 252.4€k
+41,Revenue/site 2024A,269.70€k,269.72€k,0.010,0.5,PASS,194.2m / 720 sites * 1000 = 269.7€k
+42,Revenue/site 2025O,301.30€k,301.25€k,0.020,0.5,PASS,216.9m / 720 sites * 1000 = 301.2€k
+43,Geography revenue split sums to 100%,100.00%,100.00%,0.000,0.1,PASS,UK 39.0% + DE 37.0% + DMI 24.0%
+44,Geography EBITDA split sums to 100%,100.00%,100.00%,0.000,0.1,PASS,UK 44.0% + DE 35.0% + DMI 21.0%
+45,Programme mix sum FY22A,100.00%,99.00%,1.000,1.5,PASS,Intro 48.0% + Mid 35.0% + Premium 16.0%
+46,Programme mix sum FY23A,100.00%,100.00%,0.000,1.5,PASS,Intro 45.0% + Mid 37.0% + Premium 18.0%
+47,Programme mix sum FY24A,100.00%,100.00%,0.000,1.5,PASS,Intro 43.0% + Mid 36.0% + Premium 21.0%
+48,Programme mix sum LTM25A,100.00%,99.00%,1.000,1.5,PASS,Intro 41.0% + Mid 35.0% + Premium 23.0%
+49,Premium mix trend (monotonic increase),increasing FY22A→LTM25A,16.0% → 18.0% → 21.0% → 23.0%,,0.0,PASS,Premium share should increase each period per IC thesis
+50,Opening leverage (Unitranche / Structuring EBITDA),3.50x,3.55x,1.400,2.0,PASS,€225.0m UT (CAF undrawn at close) / €63.4m = 3.55x. Full draw (UT+CAF): 4.34x
+51,LTV (Net Debt / EV),44.00%,44.36%,0.820,1.0,PASS,€225.0m / (€63.4m × 8.0x) = 44.4%
+52,Structuring EBITDA vs LTM EBITDA delta,LTM 67.6m → Structuring 63.4m,Delta = -€4.2m,,0.0,INFO,"€4.2m reduction from LTM to structuring EBITDA. Stated adjustments: +€0.2m legal, +€0.3m water provision, -€1.3m standalone costs = -€0.8m. Residual -€3.4m likely FY25F budget shortfall vs LTM actuals or additional PF items."

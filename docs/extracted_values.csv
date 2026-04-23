@@ -1,0 +1,129 @@
+Category,Metric,Extracted Value,Source / Slide
+LTM,Period,LTM Jun-25,Slide 6
+LTM,Revenue (€m),215.5,Slide 6
+LTM,EBITDA (€m),67.6,Slide 6
+LTM,EBITDA margin %,31.0,Slide 6
+LTM,RPW (€),8.8,Slide 6
+LTM,Sites,720,Slide 6
+CAGR,Revenue CAGR %,7.3,FY22A-LTM Jun-25
+CAGR,EBITDA CAGR %,5.3,FY22A–LTM Jun-25
+CAGR,RPW CAGR %,10.9,FY22A–LTM Jun-25
+CAGR,Rev/Site CAGR %,7.5,Stated
+Deal Terms,Unitranche (€m),,Slide 3
+Deal Terms,CAF (€m),,Slide 3
+Deal Terms,RCF (€m),,Slide 3
+Deal Terms,Opening leverage (x),3.5,Slide 3 — Unitranche / Structuring EBITDA
+Deal Terms,Valuation (x EBITDA),,Slide 3
+Deal Terms,LTV %,44.0,Slide 3
+Geography,UK Revenue %,39.0,Slide 5
+Geography,Germany Revenue %,37.0,Slide 5
+Geography,DMI Revenue %,24.0,Slide 5
+Geography,UK EBITDA %,44.0,Slide 5
+Geography,Germany EBITDA %,35.0,Slide 5
+Geography,DMI EBITDA %,21.0,Slide 5
+Programme Mix,FY22A Introductory %,48.0,chart-extracted
+Programme Mix,FY22A Mid-Range %,35.0,chart-extracted
+Programme Mix,FY22A Premium %,16.0,chart-extracted
+Programme Mix,FY23A Introductory %,45.0,chart-extracted
+Programme Mix,FY23A Mid-Range %,37.0,chart-extracted
+Programme Mix,FY23A Premium %,18.0,chart-extracted
+Programme Mix,FY24A Introductory %,43.0,chart-extracted
+Programme Mix,FY24A Mid-Range %,36.0,chart-extracted
+Programme Mix,FY24A Premium %,21.0,chart-extracted
+Programme Mix,LTM25A Introductory %,41.0,chart-extracted
+Programme Mix,LTM25A Mid-Range %,35.0,chart-extracted
+Programme Mix,LTM25A Premium %,23.0,chart-extracted
+Historical P&L,1999A Revenue (€m),71.5,Chart
+Historical P&L,1999A EBITDA (€m),24.8,Chart
+Historical P&L,1999A EBITDA margin %,34.7,Derived
+Historical P&L,2000A Revenue (€m),73.4,Chart
+Historical P&L,2000A EBITDA (€m),28.6,Chart
+Historical P&L,2000A EBITDA margin %,38.9,Derived
+Historical P&L,2001A Revenue (€m),78.8,Chart
+Historical P&L,2001A EBITDA (€m),30.9,Chart
+Historical P&L,2001A EBITDA margin %,39.2,Derived
+Historical P&L,2002A Revenue (€m),78.0,Chart
+Historical P&L,2002A EBITDA (€m),31.1,Chart
+Historical P&L,2002A EBITDA margin %,39.9,Derived
+Historical P&L,2003A Revenue (€m),90.7,Chart
+Historical P&L,2003A EBITDA (€m),38.9,Chart
+Historical P&L,2003A EBITDA margin %,42.9,Derived
+Historical P&L,2004A Revenue (€m),88.8,Chart
+Historical P&L,2004A EBITDA (€m),37.3,Chart
+Historical P&L,2004A EBITDA margin %,42.0,Derived
+Historical P&L,2005A Revenue (€m),95.0,Chart
+Historical P&L,2005A EBITDA (€m),40.0,Chart
+Historical P&L,2005A EBITDA margin %,42.1,Derived
+Historical P&L,2006A Revenue (€m),99.0,Chart
+Historical P&L,2006A EBITDA (€m),38.9,Chart
+Historical P&L,2006A EBITDA margin %,39.2,Derived
+Historical P&L,2007A Revenue (€m),98.4,Chart
+Historical P&L,2007A EBITDA (€m),37.1,Chart
+Historical P&L,2007A EBITDA margin %,37.8,Derived
+Historical P&L,2008A Revenue (€m),108.2,Chart
+Historical P&L,2008A EBITDA (€m),37.6,Chart
+Historical P&L,2008A EBITDA margin %,34.7,Derived
+Historical P&L,2009A Revenue (€m),113.8,Chart
+Historical P&L,2009A EBITDA (€m),35.1,Chart
+Historical P&L,2009A EBITDA margin %,30.8,Derived
+Historical P&L,2010A Revenue (€m),110.4,Chart
+Historical P&L,2010A EBITDA (€m),33.0,Chart
+Historical P&L,2010A EBITDA margin %,29.9,Derived
+Historical P&L,2011A Revenue (€m),118.2,Chart
+Historical P&L,2011A EBITDA (€m),40.8,Chart
+Historical P&L,2011A EBITDA margin %,34.5,Derived
+Historical P&L,2019A Revenue (€m),164.0,Chart
+Historical P&L,2019A EBITDA (€m),43.0,Chart
+Historical P&L,2019A EBITDA margin %,26.2,Derived
+Historical P&L,2020A Revenue (€m),142.0,Chart
+Historical P&L,2020A EBITDA (€m),34.0,Chart
+Historical P&L,2020A EBITDA margin %,23.9,Derived
+Historical P&L,2021A Revenue (€m),170.0,Chart
+Historical P&L,2021A EBITDA (€m),52.0,Chart
+Historical P&L,2021A EBITDA margin %,30.6,Derived
+Historical P&L,2022A Revenue (€m),181.0,Chart
+Historical P&L,2022A EBITDA (€m),58.0,Chart
+Historical P&L,2022A EBITDA margin %,32.0,Derived
+Historical P&L,2023A Revenue (€m),181.0,Chart
+Historical P&L,2023A EBITDA (€m),55.0,Chart
+Historical P&L,2023A EBITDA margin %,30.4,Derived
+Historical P&L,2024A Revenue (€m),194.2,Chart
+Historical P&L,2024A EBITDA (€m),59.5,Chart
+Historical P&L,2024A EBITDA margin %,30.6,Derived
+Historical P&L,2025O Revenue (€m),216.9,Chart
+Historical P&L,2025O EBITDA (€m),64.7,Chart
+Historical P&L,2025O EBITDA margin %,29.8,Derived
+Rev/Site,2002A RPW (€k),99.8,Chart
+Rev/Site,2002A Sites,781,Chart
+Rev/Site,2003A RPW (€k),114.8,Chart
+Rev/Site,2003A Sites,790,Chart
+Rev/Site,2004A RPW (€k),110.6,Chart
+Rev/Site,2004A Sites,803,Chart
+Rev/Site,2005A RPW (€k),114.9,Chart
+Rev/Site,2005A Sites,827,Chart
+Rev/Site,2006A RPW (€k),116.0,Chart
+Rev/Site,2006A Sites,854,Chart
+Rev/Site,2007A RPW (€k),110.6,Chart
+Rev/Site,2007A Sites,889,Chart
+Rev/Site,2008A RPW (€k),118.1,Chart
+Rev/Site,2008A Sites,916,Chart
+Rev/Site,2009A RPW (€k),125.9,Chart
+Rev/Site,2009A Sites,904,Chart
+Rev/Site,2010A RPW (€k),124.1,Chart
+Rev/Site,2010A Sites,889,Chart
+Rev/Site,2011A RPW (€k),138.1,Chart
+Rev/Site,2011A Sites,856,Chart
+Rev/Site,2019A RPW (€k),219.3,Chart
+Rev/Site,2019A Sites,748,Chart
+Rev/Site,2020A RPW (€k),192.9,Chart
+Rev/Site,2020A Sites,736,Chart
+Rev/Site,2021A RPW (€k),233.5,Chart
+Rev/Site,2021A Sites,728,Chart
+Rev/Site,2022A RPW (€k),251.0,Chart
+Rev/Site,2022A Sites,721,Chart
+Rev/Site,2023A RPW (€k),252.4,Chart
+Rev/Site,2023A Sites,717,Chart
+Rev/Site,2024A RPW (€k),269.7,Chart
+Rev/Site,2024A Sites,720,Chart
+Rev/Site,2025O RPW (€k),301.3,Chart
+Rev/Site,2025O Sites,720,Chart

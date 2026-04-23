@@ -1,0 +1,1260 @@
+Loading: /Volumes/Expansion/ares/docs/IMO Car Wash - Early Read_vDRAFT.pptx
+================================================================================
+Total slides: 24
+Slide width:  10.00 inches
+Slide height: 7.50 inches
+================================================================================
+
+================================================================================
+SLIDE 1
+================================================================================
+  Layout: Title_Slide_Abstract_Logo
+  Shapes on slide: 4
+  Shape[0]: name='Title 1' type=PLACEHOLDER (14)
+    [TextFrame] full_text: IMO Car Wash – Early Read
+    Para[0]: IMO Car Wash – Early Read
+  Shape[1]: name='Subtitle 2' type=PLACEHOLDER (14)
+    [TextFrame] full_text: Deal Team: Lideus I De Jager I Meringolo
+AML: London office
+
+November 2025
+    Para[0]: Deal Team: Lideus I De Jager I Meringolo
+    Para[1]: AML: London office
+    Para[3]: November 2025
+  Shape[2]: name='Picture 2' type=PICTURE (13)
+  Shape[3]: name='Table 3' type=TABLE (19)
+    [Table] 5 rows x 2 cols
+      Row 0: Glossary || 
+      Row 1: IO || Independent Operator
+      Row 2: RPW || Revenue Per Wash
+      Row 3: HCW || Hand Car Wash
+      Row 4:  || 
+
+================================================================================
+SLIDE 2
+================================================================================
+  Layout: Title_and_Content-No_Arrow
+  Shapes on slide: 2
+  Shape[0]: name='Title 1' type=PLACEHOLDER (14)
+    [TextFrame] full_text: Situation Overview
+    Para[0]: Situation Overview 
+  Shape[1]: name='Content Placeholder 9' type=PLACEHOLDER (14)
+    [TextFrame] full_text: Transaction Overview 
+Ares has been approached by One Rock Capital Partners (“One Rock” or the “Sponsor”) to consider an acquisition financing for IMO Car Wash (“IMO” or the “Company”), which is the world’s largest carwash group, being carved-out from Driven Brands (NASDAQ:DRVN, EVx ~9.2x). 
+We participated in a lender education earlier in September run by Rothschild and provided conservative feedback (3-3.5x TNL) with the intention of engaging in direct sponsor discussions should the process progress and a potential deal at acceptable risk-adjusted returns emerge. One Rock is one of three bidders through to the final round, with bids due on 18th November.
+Overleaf, the DT has outlined the corporate history given IMO has gone through a series of private equity ownership changes since its foundation, and also included an overview of the 2009 restructuring on the back of Carlyle’s acquisition in 2006. In 2012, EDL were IC approved to participate in a refinancing process, however an alternative financing was ultimately put in place.
+The DT has spoken to our USDL team who has experience investing in the carwash space, including current portfolio company ‘Quick Quack’ which was financed at 4x opening leverage and DDTL with incurrence up to 6.25x. The US market is well-penetrated, and platforms have been largely resilient, with a current shift from full-service to express car washes and higher uptake of membership models, which is a similar approach to the one adopted by IMO in the European market.
+The information provided to-date includes a lender presentation, VCDD (BCG) and VFDD (EY). The DT has also leveraged materials received as part of the 2012 refi process which gives us a good view of long-term trading performance, going back to 1999, see further details on p.17. We have further conducted two expert calls and discussed the case with One Rock. If we should proceed with the opportunity, we will get access to the buyside DD suite and further VDR access.
+Company Overview
+Overview: IMO is the world’s largest car wash company generating €63.4m of EBITDA in FY25F (Dec y/e) including €1.3m standalone cost adjustments,  from revenues of €216m (EBITDA margin 29%).  The Business has developed a niche in the automated conveyor (tunnel) type car washes, and the business runs 720 sites across 12 geographies with a focus on Western Europe and in particular Germany and the UK.  Broadly the business can be divided into three divisions:
+UK (39% and 44% of FY25O Group Revenue and EBITDA respectively), the Company operates 245 sites and holds 93% market share in the tunnel segment. Key competition is coming from independent Hand Car Washes (“HCWs”) and in-bay and self-serving jet wash installations on e.g. petrol forecourts. 
+Germany (37% / 35%), the Company operates 279 sites and holds 14% market share in the more competitive tunnel-wash segment in Germany. 
+DMI (24% / 21%) covering mature countries e.g. Australia, France, Belgium, Portugal, and Spain as well as growth markets of Eastern Europe e.g. Poland, Hungary, Austria and the Czech Republic.
+IMO runs an Independent Operator (”IO”) model, where IMO retains the full ownership of the car wash operations and marketing, but outsources site level labour to IOs who earn a commission % on each wash provided and are responsible for staffing, increasing the variability of the cost base.
+Financials: Revenue growth of +7.3% CAGR (FY22A-LTM Jun-25) reaching €215.5m, gross margin of ~65% and PF Adj. Standalone EBITDA of €63.4m (i.e., 29% margin).
+Ares Angle
+Ability to provide the entire day-1 financing package and follow-on capital to support sponsor growth plans
+Strong relationship with One Rock
+Level of historical information and diligence, having reviewed the asset in 2012
+    Para[0]: Transaction Overview 
+    Para[1]: Ares has been approached by One Rock Capital Partners (“One Rock” or the “Sponsor”) to consider an acquisition financing for IMO Car Wash (“IMO” or the “Company”), which is the world’s largest carwash group, being carved-out from Driven Brands (NASDAQ:DRVN, EVx ~9.2x). 
+    Para[2]: We participated in a lender education earlier in September run by Rothschild and provided conservative feedback (3-3.5x TNL) with the intention of engaging in direct sponsor discussions should the process progress and a potential deal at acceptable risk-adjusted returns emerge. One Rock is one of three bidders through to the final round, with bids due on 18th November.
+    Para[3]: Overleaf, the DT has outlined the corporate history given IMO has gone through a series of private equity ownership changes since its foundation, and also included an overview of the 2009 restructuring on the back of Carlyle’s acquisition in 2006. In 2012, EDL were IC approved to participate in a refinancing process, however an alternative financing was ultimately put in place.
+    Para[4]: The DT has spoken to our USDL team who has experience investing in the carwash space, including current portfolio company ‘Quick Quack’ which was financed at 4x opening leverage and DDTL with incurrence up to 6.25x. The US market is well-penetrated, and platforms have been largely resilient, with a current shift from full-service to express car washes and higher uptake of membership models, which is a similar approach to the one adopted by IMO in the European market.
+    Para[5]: The information provided to-date includes a lender presentation, VCDD (BCG) and VFDD (EY). The DT has also leveraged materials received as part of the 2012 refi process which gives us a good view of long-term trading performance, going back to 1999, see further details on p.17. We have further conducted two expert calls and discussed the case with One Rock. If we should proceed with the opportunity, we will get access to the buyside DD suite and further VDR access.
+    Para[6]: Company Overview
+    Para[7]: Overview: IMO is the world’s largest car wash company generating €63.4m of EBITDA in FY25F (Dec y/e) including €1.3m standalone cost adjustments,  from revenues of €216m (EBITDA margin 29%).  The Business has developed a niche in the automated conveyor (tunnel) type car washes, and the business runs 720 sites across 12 geographies with a focus on Western Europe and in particular Germany and the UK.  Broadly the business can be divided into three divisions:
+    Para[8]: UK (39% and 44% of FY25O Group Revenue and EBITDA respectively), the Company operates 245 sites and holds 93% market share in the tunnel segment. Key competition is coming from independent Hand Car Washes (“HCWs”) and in-bay and self-serving jet wash installations on e.g. petrol forecourts. 
+    Para[9]: Germany (37% / 35%), the Company operates 279 sites and holds 14% market share in the more competitive tunnel-wash segment in Germany. 
+    Para[10]: DMI (24% / 21%) covering mature countries e.g. Australia, France, Belgium, Portugal, and Spain as well as growth markets of Eastern Europe e.g. Poland, Hungary, Austria and the Czech Republic.
+    Para[11]: IMO runs an Independent Operator (”IO”) model, where IMO retains the full ownership of the car wash operations and marketing, but outsources site level labour to IOs who earn a commission % on each wash provided and are responsible for staffing, increasing the variability of the cost base.
+    Para[12]: Financials: Revenue growth of +7.3% CAGR (FY22A-LTM Jun-25) reaching €215.5m, gross margin of ~65% and PF Adj. Standalone EBITDA of €63.4m (i.e., 29% margin).
+    Para[13]: Ares Angle
+    Para[14]: Ability to provide the entire day-1 financing package and follow-on capital to support sponsor growth plans
+    Para[15]: Strong relationship with One Rock
+    Para[16]: Level of historical information and diligence, having reviewed the asset in 2012
+
+================================================================================
+SLIDE 3
+================================================================================
+  Layout: Title and Content
+  Shapes on slide: 8
+  Shape[0]: name='Rectangle 6' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: 1965: IMO was founded as “Bounce Car Wash Group”
+1998: Bridgepoint acquisition
+2002: Significant M&A activity, adding Toman group with 296 sites
+2004: JP Morgan Partners acquisition (EV £350m)
+2006: Carlyle acquisition (EV £450m)
+2008 (Dec): Banking covenants breached
+2009: Lender acquisition (debt for equity swap)
+2010-2011: Switzerland business disposed, Australian market entry
+2012: Debt refinancing via Rothschild process, Ares reviewed / IC approved, ultimately financed by UT/2L financing from HPS, GS, and Castle Hill.
+2014: TDR acquisition estimated at ~8x supported by 5x SS HY Notes.
+2020: Driven Brands acquisition (partly owned by Roark capital)
+2021: Driven Brands IPO as the largest automotive aftermarket services business in the US where IMO constitutes the international carwash segment
+2025 (Feb): Driven Brands divests US carwash business for $385m / ~8x. Equity research analysts deem IMO of higher quality due to less capex intense operations.
+    Para[0]: 1965: IMO was founded as “Bounce Car Wash Group”
+    Para[1]: 1998: Bridgepoint acquisition
+    Para[2]: 2002: Significant M&A activity, adding Toman group with 296 sites
+    Para[3]: 2004: JP Morgan Partners acquisition (EV £350m)
+    Para[4]: 2006: Carlyle acquisition (EV £450m)
+    Para[5]: 2008 (Dec): Banking covenants breached
+    Para[6]: 2009: Lender acquisition (debt for equity swap)
+    Para[7]: 2010-2011: Switzerland business disposed, Australian market entry
+    Para[8]: 2012: Debt refinancing via Rothschild process, Ares reviewed / IC approved, ultimately financed by UT/2L financing from HPS, GS, and Castle Hill.
+    Para[9]: 2014: TDR acquisition estimated at ~8x supported by 5x SS HY Notes.
+    Para[10]: 2020: Driven Brands acquisition (partly owned by Roark capital)
+    Para[11]: 2021: Driven Brands IPO as the largest automotive aftermarket services business in the US where IMO constitutes the international carwash segment
+    Para[12]: 2025 (Feb): Driven Brands divests US carwash business for $385m / ~8x. Equity research analysts deem IMO of higher quality due to less capex intense operations.
+  Shape[1]: name='Rectangle 5' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: Corporate Timeline
+    Para[0]: Corporate Timeline
+  Shape[2]: name='Rectangle 7' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: Restructuring summary
+    Para[0]: Restructuring summary
+  Shape[3]: name='TextBox 9' type=TEXT_BOX (17)
+    [TextFrame] full_text: In 2006, Carlyle acquired the business for c.£500m equating to an 11.3x  FY05A EBITDA.  The sources and uses were as follows:
+    Para[0]: In 2006, Carlyle acquired the business for c.£500m equating to an 11.3x  FY05A EBITDA.  The sources and uses were as follows:
+  Shape[4]: name='Table 11' type=TABLE (19)
+    [Table] 7 rows x 6 cols
+      Row 0: Uses (£m) ||  || Sources (£m) ||  ||  || 
+      Row 1:  ||  ||  ||  || x 2005A EBITDA1 || % of total
+      Row 2: Acq. Price || 475 || Equity || 172 || 3.9x || 35%
+      Row 3: Fees || 16 || PIK Note || 5 || 0.1x || 1%
+      Row 4: Opening cash || 6 || Mezzanine || 90 || 2.1x || 18%
+      Row 5:  ||  || Senior Loans || 230 || 5.2x || 46%
+      Row 6: Total || 497 || Total || 497 || 11.3x || 100%
+  Shape[5]: name='TextBox 13' type=TEXT_BOX (17)
+    [TextFrame] full_text: Carlyle pursued an aggressive rollout strategy, with a particular emphasis on the UK, growing total sites from 827 (2005) to 916 (2008) and increasing drawn senior debt from £230m to £313m.
+EBITDA fell from £44m at structuring to £35m – the deterioration was mainly driven by (i) poor weather (2007 2008 were amongst the wettest years on record in the UK), (ii) changing competitive dynamics with significant increase in HCWs in the UK, leading to falling site EBITDA in the region, as well as (iii) poor IO management, with single IOs often operating multiple sites and hence not having clear focus/guidance on KPIs. This came on top of the GFC macro backdrop.
+Given the high opening leverage and business underperformance vs. sponsor plan, the Group breached covenants in 2008.  This ultimately led to a non-consensual restructure with the mezzanine lenders and Carlyle being squeezed out of the structure as the valuation was assessed to break in the senior. 
+The senior debt was reduced to £185m as part of the restructure and a second-lien instrument inserted with the equity attached.
+Following the restructure, the UK rollout was halted and the focus shifted to site refurbishment and the sale / closure of loss-making sites and as part of Driven Brands the group has streamlined European presence as a non-core asset.
+    Para[0]: Carlyle pursued an aggressive rollout strategy, with a particular emphasis on the UK, growing total sites from 827 (2005) to 916 (2008) and increasing drawn senior debt from £230m to £313m.
+    Para[1]: EBITDA fell from £44m at structuring to £35m – the deterioration was mainly driven by (i) poor weather (2007 2008 were amongst the wettest years on record in the UK), (ii) changing competitive dynamics with significant increase in HCWs in the UK, leading to falling site EBITDA in the region, as well as (iii) poor IO management, with single IOs often operating multiple sites and hence not having clear focus/guidance on KPIs. This came on top of the GFC macro backdrop.
+    Para[2]: Given the high opening leverage and business underperformance vs. sponsor plan, the Group breached covenants in 2008.  This ultimately led to a non-consensual restructure with the mezzanine lenders and Carlyle being squeezed out of the structure as the valuation was assessed to break in the senior. 
+    Para[3]: The senior debt was reduced to £185m as part of the restructure and a second-lien instrument inserted with the equity attached.
+    Para[4]: Following the restructure, the UK rollout was halted and the focus shifted to site refurbishment and the sale / closure of loss-making sites and as part of Driven Brands the group has streamlined European presence as a non-core asset.
+  Shape[6]: name='Title 1' type=PLACEHOLDER (14)
+    [TextFrame] full_text: Group Background
+    Para[0]: Group Background
+  Shape[7]: name='TextBox 15' type=TEXT_BOX (17)
+    [TextFrame] full_text: 1) Structuring EBITDA ~£44m
+    Para[0]: 1) Structuring EBITDA ~£44m
+
+================================================================================
+SLIDE 4
+================================================================================
+  Layout: Title_and_Content
+  Shapes on slide: 11
+  Shape[0]: name='Rectangle: Rounded Corners 9' type=AUTO_SHAPE (1)
+  Shape[1]: name='Picture 21' type=PICTURE (13)
+  Shape[2]: name='Title 1' type=TEXT_BOX (17)
+    [TextFrame] full_text: Transaction Overview
+    Para[0]: Transaction Overview
+  Shape[3]: name='TextBox 1' type=TEXT_BOX (17)
+    [TextFrame] full_text: MdJ
+    Para[0]: MdJ
+  Shape[4]: name='Picture 24' type=PICTURE (13)
+  Shape[5]: name='Rectangle 4' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: Discuss CAF amount
+    Para[0]: Discuss CAF amount
+  Shape[6]: name='Rectangle 5' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: TBU
+    Para[0]: TBU
+  Shape[7]: name='Rectangle 2' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: Can we make quantum a around €230m?
+    Para[0]: Can we make quantum a around €230m?
+  Shape[8]: name='Content Placeholder 4' type=PLACEHOLDER (14)
+    [TextFrame] full_text: Day-1 financing package comprising: 
+€225m Unitranche with 6-year tenor, priced at EURIBOR + 5.50% (0.50% floor) and 2.50% fees to yield 8.39% 3-year IRR.
+€[50]m CAF, priced in line with the Unitranche. 
+€10m SS RCF, 5.5-year tenor, to be provided by a commercial bank. Ares offer to underwrite with fee passthrough for first 3m post-closing. 
+Incurrence: Opening at 3.5x
+Call protection: NC1, 101 (carve-out for Ares led refinancing and 10% p.a.)
+Structuring EBITDA: €63.4m based on FY25F PF Adj. Standalone EBITDA
+Opening leverage / LTV / Valuation: 3.5x opening net leverage, representing an LTV of 44%, assuming a valuation of 8x, which the deal team has been guided towards. A more detailed valuation analysis will be undertaken at the next stage.
+    Para[0]: Day-1 financing package comprising: 
+    Para[1]: €225m Unitranche with 6-year tenor, priced at EURIBOR + 5.50% (0.50% floor) and 2.50% fees to yield 8.39% 3-year IRR.
+    Para[2]: €[50]m CAF, priced in line with the Unitranche. 
+    Para[3]: €10m SS RCF, 5.5-year tenor, to be provided by a commercial bank. Ares offer to underwrite with fee passthrough for first 3m post-closing. 
+    Para[4]: Incurrence: Opening at 3.5x
+    Para[5]: Call protection: NC1, 101 (carve-out for Ares led refinancing and 10% p.a.)
+    Para[6]: Structuring EBITDA: €63.4m based on FY25F PF Adj. Standalone EBITDA
+    Para[7]: Opening leverage / LTV / Valuation: 3.5x opening net leverage, representing an LTV of 44%, assuming a valuation of 8x, which the deal team has been guided towards. A more detailed valuation analysis will be undertaken at the next stage.
+  Shape[9]: name='Picture 11' type=PICTURE (13)
+  Shape[10]: name='TextBox 13' type=TEXT_BOX (17)
+    [TextFrame] full_text: U.S. Convenience Store and Car Wash Industry Update | Fall 2024
+    Para[0]: U.S. Convenience Store and Car Wash Industry Update | Fall 2024
+
+================================================================================
+SLIDE 5
+================================================================================
+  Layout: Title_Only
+  Shapes on slide: 6
+  Shape[0]: name='Title 3' type=PLACEHOLDER (14)
+    [TextFrame] full_text: Key Facility Terms
+    Para[0]: Key Facility Terms
+  Shape[1]: name='Table 4' type=TABLE (19)
+    [Table] 16 rows x 4 cols
+      Row 0:  || Unitranche || CAF || SS RCF
+      Row 1: Headline Economics & Terms ||  ||  || 
+      Row 2: Quantum / Ares hold || €225m / 100% || €[50]m / 100% || €[10]m / 100%
+      Row 3: Tenor / Availability period || 6.0 years || 6.0 years / 3-year availability period || 5.5 years
+      Row 4: Security / Ranking || Senior secured || Senior secured || Super Senior secured
+      Row 5: Repayment || Bullet || Bullet || Revolving
+      Row 6: Cash margin (opening) || EURIBOR + 5.50% || EURIBOR + 5.50% || UT terms while held by Ares
+      Row 7: PIK margin / toggle || Up to 200bps PIK toggle option subject to 4.0% min. cash pay and 25bps premium per 100bps PIK’ed (pro-rata); no EoD at election ||  || N/A
+      Row 8: Floor || 0.50% || 0.50% || To be agreed with SS lenders
+      Row 9: Fees || 2.50% upfront || 2.50%. 50% upfront / 50% earlier of first draw,  cancellation, or end of availability period || Fee pass through if placed within 3 months, 50% if between 3-6m and none thereafter.
+      Row 10: Prepayment protection || NC1 (min 101), 101, par. 10% p.a. carve-out for voluntary prepayments on drawn amounts ||  || N/A
+      Row 11: Margin ratchet |  | 3.50x Opening TNLR ||  ||  || 
+      Row 12: Financial covenants || Leverage: Total net leverage covenant set at 35% headroom to opening, flat for three years, thereafter semi-annual stepdowns of 0.25x. SS covenant at 10% wider EBITDA headroom. | Borrowings: Non-contingent deferred consideration or crystallised earn outs to be included in total debt. | First test date: Second quarter post-Closing | Max Capex: Set at [25]% headroom to financing case to be agreed (annual test) ||  || 
+      Row 13: Debt incurrence || PF total net leverage ≤ Opening | Incurrence prior to first compliance certificate: Based on LTM Actuals | CAF purpose: Permitted acquisitions, capex, deferred considerations, restructuring and/or reorg, fees costs and expenses ||  || 
+      Row 14: EBITDA definition || 20% aggregate post-EBITDA adjustment cap, subject to aggregate thresholds >10% CEO/CFO verification / >15% independent third-party diligence | Pro forma adjustments include cost synergies and cost savings from permitted acquisitions and group initiatives as well as RR related to greenfield sites, realisable within 18 months and included in cap. ||  || 
+      Row 15: Minimum equity || 50% ||  || 
+  Shape[2]: name='Table 5' type=TABLE (19)
+    [Table] 5 rows x 3 cols
+      Row 0: Total net leverage || UT & CAF | (UW margin) || SSTL/RCF
+      Row 1: >3.75x || 5.75% || 3.25%
+      Row 2: >3.25x and ≤ 3.75x (opening) || 5.50% || 3.25%
+      Row 3: >2.75x and ≤ 3.25x || 5.25% || 3.25%
+      Row 4: ≤ 2.75x || 5.00% || 3.25%
+  Shape[3]: name='TextBox 6' type=TEXT_BOX (17)
+    [TextFrame] full_text: 9 months holiday on downward ratchet
+Top of margin ratchet whilst EoD continuing
+No limit on step-ups/downs
+SLL ratchet TBD
+    Para[0]: 9 months holiday on downward ratchet
+    Para[1]: Top of margin ratchet whilst EoD continuing
+    Para[2]: No limit on step-ups/downs
+    Para[3]: SLL ratchet TBD
+  Shape[4]: name='Rectangle 7' type=AUTO_SHAPE (1)
+  Shape[5]: name='TextBox 1' type=TEXT_BOX (17)
+    [TextFrame] full_text: MdJ
+    Para[0]: MdJ
+
+================================================================================
+SLIDE 6
+================================================================================
+  Layout: 3_Title_and_Content-No_Arrow
+  Shapes on slide: 2
+  Shape[0]: name='Title 1' type=PLACEHOLDER (14)
+    [TextFrame] full_text: Investment Merits
+    Para[0]: Investment Merits
+  Shape[1]: name='TextBox 16' type=TEXT_BOX (17)
+    [TextFrame] full_text: Market Leader in conveyor washing in Europe
+IMO is the largest car wash company globally, delivering over 24m washes annually across 12 countries with 720 sites as of Jun-25. This scale provides geographic diversity, partially mitigating weather risk and enabling purchasing advantages over its competitors.
+UK and Germany are the largest markets, representing  76% of FY25O revenue. IMO is 7x larger than its nearest competitor in Europe.
+In the UK, IMO is the dominant tunnel wash player with ~90% market share. In Germany, it leads with ~16% share and 7x more sites vs. second-largest player, operating larger-scale sites at higher price point. 
+IMO benchmarks towards the lower price points in the market, however it has following renovations shifted towards increased premiumization and seen a mix-shift towards higher RPW as a result. It performs well on KPCs with a NPS score of 43 in Germany and 19 in the UK, being the highest in the UK market. 
+Supportive regulatory tailwinds 
+IMO’s portfolio of sites consist exclusively of tunnel wash systems, which are preferred by regulators over HCW sites given the historical breaches of health and safety rules and employment regulations of the latter. Tunnel car washes are safer for the environment as they collect wastewater, filter it and then allow it to flow into the sewage system, whereas HCWs often let untreated wastewater with chemicals run into drains and seep into groundwater. Notably, 80% of all the water at IMO sites is reused, and all water treated before being released. 
+UK government has committed to legislate HCWs amid rising enforcement actions and fines over illegal employment, as well as tax evasion (estimated £0.5bn lost in tax revenue p.a.). In Jul-24, there were 260 raids on HCWs with fines being handed out, with an additional 1.5k additional raids on HCWs since, and £2.25m fines imposed. – these market dynamics are in favour of established and professional players, such as IMO.  
+IMO generates 37% of its EBITDA in Germany where there is strict regulation prohibiting the disposal of untreated water. As a result, HCW are not prevalent in the market and DIY is therefore generally not allowed. This increases the size of the addressable market for automatic car washes in the country.
+Resilient business model
+Car washing is a relatively low-ticket purchase, starting at £6 per wash, with demonstrated resilience through GFC and covid periods. Customers typically place convenience at the top of their purchasing criteria and are reluctant to move to more time-consuming manual washing. Whilst the Business’ performance is impacted by adverse weather, EBITDA has remained relatively resilient over time, as outlined in Appendix I.
+Platform benefits from centralized procurement and supply purchasing power
+Centralised procurement delivers scale benefits across regions, providing sourcing and cost efficiency. Distribution is supported by regional warehouses ensuring reliable supply chain coverage. Enhanced IO model has allowed IMO to reduce supply of wash chemical on hand from 6 months to as-needed through improved resource management. 
+Resilient financials, strong cash conversion and downside protection via break-up potential or run for cash
+Strong historical financial profile with LTM Jun-25 revenue of €215.5m and EBITDA of €67.6m (31% margin). Reported EBITDA has increased from €59.5m (FY22A) to €67.6m (LTM Jun-25) at a c.5.3% CAGR driven largely by revenue growth (c.7.3% CAGR over the same period) and partly offset by inflationary increases in the overhead cost base. The strong financial performance is supported by RPW growth of 10.9% CAGR following price increases and investments in site renovations, with~90% of sites have been renovated to date with €77m invested since FY22. 
+IMO benefits from a structurally negative working capital cycle drive by the cash/credit card nature of customer transactions. This together with relatively low maintenance capex requirements of c.€7-8m p.a. (FY23A-LTM Jun-25) or 10-15% of EBITDA drives high operating cash conversion of 82-99% over the recent historical period.
+Downside protection via break-up or run for cash, supported by freehold backing across 98 sites (13% of portfolio) with a balance sheet valuation of €98.5m in Jun-25. The business also has €113.5m of plant and equipment. The deal team will seek to verify the valuation of these assets through diligence. 
+Strong, well-capitalised sponsor with operational expertise
+One Rock closed a $4bn fund IV over the summer and has strong operational expertise supported by a large network of operating partners. Focus is to grow same store sales through commercial levers, supported by site expansion (UK focus on greenfield and Germany on M&A opportunity given fragmentation).
+    Para[0]: Market Leader in conveyor washing in Europe
+    Para[1]: IMO is the largest car wash company globally, delivering over 24m washes annually across 12 countries with 720 sites as of Jun-25. This scale provides geographic diversity, partially mitigating weather risk and enabling purchasing advantages over its competitors.
+    Para[2]: UK and Germany are the largest markets, representing  76% of FY25O revenue. IMO is 7x larger than its nearest competitor in Europe.
+    Para[3]: In the UK, IMO is the dominant tunnel wash player with ~90% market share. In Germany, it leads with ~16% share and 7x more sites vs. second-largest player, operating larger-scale sites at higher price point. 
+    Para[4]: IMO benchmarks towards the lower price points in the market, however it has following renovations shifted towards increased premiumization and seen a mix-shift towards higher RPW as a result. It performs well on KPCs with a NPS score of 43 in Germany and 19 in the UK, being the highest in the UK market. 
+    Para[5]: Supportive regulatory tailwinds 
+    Para[6]: IMO’s portfolio of sites consist exclusively of tunnel wash systems, which are preferred by regulators over HCW sites given the historical breaches of health and safety rules and employment regulations of the latter. Tunnel car washes are safer for the environment as they collect wastewater, filter it and then allow it to flow into the sewage system, whereas HCWs often let untreated wastewater with chemicals run into drains and seep into groundwater. Notably, 80% of all the water at IMO sites is reused, and all water treated before being released. 
+    Para[7]: UK government has committed to legislate HCWs amid rising enforcement actions and fines over illegal employment, as well as tax evasion (estimated £0.5bn lost in tax revenue p.a.). In Jul-24, there were 260 raids on HCWs with fines being handed out, with an additional 1.5k additional raids on HCWs since, and £2.25m fines imposed. – these market dynamics are in favour of established and professional players, such as IMO.  
+    Para[8]: IMO generates 37% of its EBITDA in Germany where there is strict regulation prohibiting the disposal of untreated water. As a result, HCW are not prevalent in the market and DIY is therefore generally not allowed. This increases the size of the addressable market for automatic car washes in the country.
+    Para[9]: Resilient business model
+    Para[10]: Car washing is a relatively low-ticket purchase, starting at £6 per wash, with demonstrated resilience through GFC and covid periods. Customers typically place convenience at the top of their purchasing criteria and are reluctant to move to more time-consuming manual washing. Whilst the Business’ performance is impacted by adverse weather, EBITDA has remained relatively resilient over time, as outlined in Appendix I.
+    Para[11]: Platform benefits from centralized procurement and supply purchasing power
+    Para[12]: Centralised procurement delivers scale benefits across regions, providing sourcing and cost efficiency. Distribution is supported by regional warehouses ensuring reliable supply chain coverage. Enhanced IO model has allowed IMO to reduce supply of wash chemical on hand from 6 months to as-needed through improved resource management. 
+    Para[13]: Resilient financials, strong cash conversion and downside protection via break-up potential or run for cash
+    Para[14]: Strong historical financial profile with LTM Jun-25 revenue of €215.5m and EBITDA of €67.6m (31% margin). Reported EBITDA has increased from €59.5m (FY22A) to €67.6m (LTM Jun-25) at a c.5.3% CAGR driven largely by revenue growth (c.7.3% CAGR over the same period) and partly offset by inflationary increases in the overhead cost base. The strong financial performance is supported by RPW growth of 10.9% CAGR following price increases and investments in site renovations, with~90% of sites have been renovated to date with €77m invested since FY22. 
+    Para[15]: IMO benefits from a structurally negative working capital cycle drive by the cash/credit card nature of customer transactions. This together with relatively low maintenance capex requirements of c.€7-8m p.a. (FY23A-LTM Jun-25) or 10-15% of EBITDA drives high operating cash conversion of 82-99% over the recent historical period.
+    Para[16]: Downside protection via break-up or run for cash, supported by freehold backing across 98 sites (13% of portfolio) with a balance sheet valuation of €98.5m in Jun-25. The business also has €113.5m of plant and equipment. The deal team will seek to verify the valuation of these assets through diligence. 
+    Para[17]: Strong, well-capitalised sponsor with operational expertise
+    Para[18]: One Rock closed a $4bn fund IV over the summer and has strong operational expertise supported by a large network of operating partners. Focus is to grow same store sales through commercial levers, supported by site expansion (UK focus on greenfield and Germany on M&A opportunity given fragmentation).
+
+================================================================================
+SLIDE 7
+================================================================================
+  Layout: 3_Title_and_Content-No_Arrow
+  Shapes on slide: 5
+  Shape[0]: name='Title 1' type=PLACEHOLDER (14)
+    [TextFrame] full_text: Key Due Diligence Items (1/3)
+    Para[0]: Key Due Diligence Items (1/3)
+  Shape[1]: name='Content Placeholder 2' type=PLACEHOLDER (14)
+    [TextFrame] full_text: Impact of weather – The Group’s volumes and profitability are significantly influenced by the weather (both positively and negatively) with consumers propensity to purchase a car wash significantly lower on days with rainfall than on dry ‘wash days’ (<0.2mm precipitation). The number of washdays in any given year is a significant driver of year-on-year profitability and been a key driver for historical EBITDA fluctuations. Volumes are also negatively impacted by snow and very cold weather.
+Mitigants
+While changes in weather can impact year-on-year revenue performance, long term analysis prepared by EY from 2017 to 2025 indicates that the overall impact of weather over the long term is broadly neutral. 
+IMO has developed and refined a detailed site-specific weather model over the years, that provides a structured (albeit directional only) data-driven approach to compare historical volumes vs. historical averages. One Rock is planning to leverage this model for forward-looking management, e.g. developing seasonal promotions to support volumes. 
+The deal team will need to ensure there is flexibility within the financing structure to support years with less favourable weather conditions and run sensitivities on this basis. The deal team take comfort that revenue per site has grown consistently year on year from 2002 to 2025 (excluding CV-19) and that the IO model allows for a higher degree of cost base variability to reduce negative weather impacts.
+Governance and Independent Operator (“IO”) Model – Staffing, site ops and customer service are the responsibility of the Independent Operator, while IMO select the location, manages inventory/maintenance, pricing, marketing and operator training. IOs are paid on a commission basis (c.20% of group revenue in LTM Jun-25). It is important to ensure IOs are not adequately trained and incentivized to uphold standards of customer service and quality and to ensure a strong governance model is in place. 
+Mitigants
+IMO has recently restructured IO agreements to incentivize higher volumes and upselling. They have done this through increased commission rates across the board for IOs, which are progressive to encourage upselling (15% lowest wash tier, 25% premium washes, which lead to 5x higher commission on premium washes). There is typically a low cost associated with switching operators (e.g. in the UK, IOs can be terminated on one month’s notice). Results on sites where the IO agreements have been restructured has been positive, with 11.1% volume uplift, 24% revenue uplift, and 13% revenue per wash uplift. 
+IMO monitors site performance and addresses issues through established frameworks, while operators retain responsibility for day-to-day management and associated economic risk. IOs are kept in the loop and educated on relevant product and marketing changes. IMO has also detailed oversight on usage of chemicals and utilities, in order to address issues should there be any outlier Ios to ensure strong governance practices are upheld.
+Exposure to trends in discretionary consumer spending – Car washing is predominately a discretionary spend and consumers may look to reduce wash frequency or opt for a cheaper / manual wash if faced with falling disposable income in a tougher macro-economic environment.
+Mitigants: 
+Car washing represents a relatively low cost to consumers and IMO benefits from offering some of the most accessible prices (the lowest being £6) in the market. IMO has also seen a shift towards premium washes despite the current macro environment. In FY22A 16% of volume consisted of premium washes, increasing to 23% in LTM Jun-25. 
+The IO model serves to protect IMO’s margin during downturns by transforming labour/commission costs from a fixed to a variable cost given the risk from employment of labour rests entirely with the IO. 
+BCG CDD assessment suggests that the car wash market has been resilient during recession as customers typically do not cut spend on car washes before areas such as entertainment, home improvement of clothing, driven by the fact that cars are generally the second largest asset (after housing) held by individuals. Motorists typically drive less during a recession (-0.2% in the shallow 90’s recession and -1.0% in the GFC (in the UK)), implying a marginal decrease in car wash volumes as car utilization declines. In the US, total reported revenues from all car wash establishments reported a -5% decline YoY from 2008-09, and -1% in 2019-20 CV-19 pandemic. IMOs long term historical financials show that overall group revenue/EBITDA declined by 0.7%/4.4% from FY06-07, subsequently rebounding by 10%/1.2% in FY08.
+    Para[0]: Impact of weather – The Group’s volumes and profitability are significantly influenced by the weather (both positively and negatively) with consumers propensity to purchase a car wash significantly lower on days with rainfall than on dry ‘wash days’ (<0.2mm precipitation). The number of washdays in any given year is a significant driver of year-on-year profitability and been a key driver for historical EBITDA fluctuations. Volumes are also negatively impacted by snow and very cold weather.
+    Para[1]: Mitigants
+    Para[2]: While changes in weather can impact year-on-year revenue performance, long term analysis prepared by EY from 2017 to 2025 indicates that the overall impact of weather over the long term is broadly neutral. 
+    Para[3]: IMO has developed and refined a detailed site-specific weather model over the years, that provides a structured (albeit directional only) data-driven approach to compare historical volumes vs. historical averages. One Rock is planning to leverage this model for forward-looking management, e.g. developing seasonal promotions to support volumes. 
+    Para[4]: The deal team will need to ensure there is flexibility within the financing structure to support years with less favourable weather conditions and run sensitivities on this basis. The deal team take comfort that revenue per site has grown consistently year on year from 2002 to 2025 (excluding CV-19) and that the IO model allows for a higher degree of cost base variability to reduce negative weather impacts.
+    Para[5]: Governance and Independent Operator (“IO”) Model – Staffing, site ops and customer service are the responsibility of the Independent Operator, while IMO select the location, manages inventory/maintenance, pricing, marketing and operator training. IOs are paid on a commission basis (c.20% of group revenue in LTM Jun-25). It is important to ensure IOs are not adequately trained and incentivized to uphold standards of customer service and quality and to ensure a strong governance model is in place. 
+    Para[6]: Mitigants
+    Para[7]: IMO has recently restructured IO agreements to incentivize higher volumes and upselling. They have done this through increased commission rates across the board for IOs, which are progressive to encourage upselling (15% lowest wash tier, 25% premium washes, which lead to 5x higher commission on premium washes). There is typically a low cost associated with switching operators (e.g. in the UK, IOs can be terminated on one month’s notice). Results on sites where the IO agreements have been restructured has been positive, with 11.1% volume uplift, 24% revenue uplift, and 13% revenue per wash uplift. 
+    Para[8]: IMO monitors site performance and addresses issues through established frameworks, while operators retain responsibility for day-to-day management and associated economic risk. IOs are kept in the loop and educated on relevant product and marketing changes. IMO has also detailed oversight on usage of chemicals and utilities, in order to address issues should there be any outlier Ios to ensure strong governance practices are upheld.
+    Para[9]: Exposure to trends in discretionary consumer spending – Car washing is predominately a discretionary spend and consumers may look to reduce wash frequency or opt for a cheaper / manual wash if faced with falling disposable income in a tougher macro-economic environment.
+    Para[10]: Mitigants: 
+    Para[11]: Car washing represents a relatively low cost to consumers and IMO benefits from offering some of the most accessible prices (the lowest being £6) in the market. IMO has also seen a shift towards premium washes despite the current macro environment. In FY22A 16% of volume consisted of premium washes, increasing to 23% in LTM Jun-25. 
+    Para[12]: The IO model serves to protect IMO’s margin during downturns by transforming labour/commission costs from a fixed to a variable cost given the risk from employment of labour rests entirely with the IO. 
+    Para[13]: BCG CDD assessment suggests that the car wash market has been resilient during recession as customers typically do not cut spend on car washes before areas such as entertainment, home improvement of clothing, driven by the fact that cars are generally the second largest asset (after housing) held by individuals. Motorists typically drive less during a recession (-0.2% in the shallow 90’s recession and -1.0% in the GFC (in the UK)), implying a marginal decrease in car wash volumes as car utilization declines. In the US, total reported revenues from all car wash establishments reported a -5% decline YoY from 2008-09, and -1% in 2019-20 CV-19 pandemic. IMOs long term historical financials show that overall group revenue/EBITDA declined by 0.7%/4.4% from FY06-07, subsequently rebounding by 10%/1.2% in FY08.
+  Shape[2]: name='TextBox 6' type=TEXT_BOX (17)
+    [TextFrame] full_text: MdJ
+    Para[0]: MdJ
+  Shape[3]: name='Picture 4' type=PICTURE (13)
+  Shape[4]: name='Rectangle 3' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: Old stuff
+    Para[0]: Old stuff
+
+================================================================================
+SLIDE 8
+================================================================================
+  Layout: Title and Content
+  Shapes on slide: 4
+  Shape[0]: name='Title 1' type=PLACEHOLDER (14)
+    [TextFrame] full_text: Key Due Diligence Items (2/3)
+    Para[0]: Key Due Diligence Items (2/3)
+  Shape[1]: name='Rectangle 6' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: Inflationary exposure – IMO is exposed to inflationary pressures on both variable costs (e.g. commissions, utilities and detergents) and fixed costs (rent and overheads), hence important to assess ability to passthrough any related price increases to consumers, as price is an important KPC.
+Mitigants 
+RPW has increased in each consecutive year the DT has been able to gather data. In the post-C19 period, it has increased from €6.8 (FY22) to €8.8 (LTM Jun-25), representing a 10.9% CAGR. However, it should be noted that the recent RPW uplifts are underpinned by investments into rebranding and renovation, particularly to support the programme mix premiumization.
+The group did experience variable input cost inflation of 11.4% in the period, leading to a decline in gross margin from 66.6% to 64.5%, however the site-level EBITDA margin held steady in the 43-44% range throughout the period.
+Pricing analysis from BCG suggests further room to increase prices to consumers, with ‘bargain prices’ noted by customers on average at €7.69, vs. IMO ecowash price of €6.96, and a willingness of consumers to trade-up to higher quality washes evidenced in the historical period.
+Competitive landscape – following Carlyle’s investment in 2006 there was a steep increase is single-site HCW operators in the UK, which had a detrimental impact on the business. Key to understand current competitive trends across core geographies, including from supermarkets/fuel retailers, and how IMO is positioned.
+Mitigants
+In the UK, the Car Wash Association estimates the number of hand car washes has reduced from c.20k sites in 2018, to c.5k sites in 2024, following more stringent labour regulations. The pricing of HCWs are expected to stabilise or increase further given constraints being placed on cost items (e.g., minimum wage requirements, tax evasion, etc.) with volume shift in favour of other wash types, which should be beneficial for IMO.
+IMO currently has 60 sites at three key grocery retail partners (Tesco, Asda and Sainsbury’s) with a further 17 sites being planned. Benefits to retailers include rent compensation, together with variable compensation from wash volumes and potential to drive further store footfall. Operating car washes is deemed as non-core for retailers, who currently only offer in-bay/jet wash options at selected sites, in partnerships with OEMs however these do not offer the same throughput and related footfall to stores benefits as a tunnel wash can provide.
+Capex Requirements – The business has seen significant growth capex investment since of historical investment in sites and ongoing capex needs, key to assess ROI on growth capex and ensure sufficient coverage of maintenance capex spend in the plan.
+Renovation capex: Since FY22A, over 90% of the sites have been renovated, with renovation capex of €77m invested. The renovation primarily related to i) spend and projects to drive consistency of IMO branding across all sites and improve external presentation of sites and ii) spend to improve quality of machinery over and above external site presentation. This was considered a one-off investment and not part of a repeatable program. Average ROI on german sites was estimated at c.15% for FY23A and DY24A renovations and c.32% for UK renovations. The business is forecasting a further €11.5m of renovation capex in FY25O, following which the program will be complete. 
+Maintenance capex: forecast spend of €57m over the from FY25O-29F (€17k per site p.a. on avg), which translates to c.€7m in FY25O and €12-13m p.a. thereafter. Management view the plan as conservative, including a higher level of consistent maintenance capex to avoid the need for ‘catch up’ capex. 
+Greenfield and acquisition capex: €5-6m p.a. spend on greenfield capex for 17 new sites over the forecast (€1.5m investment per site). The plan also assumes 30 sites are acquired in Germany and 11 in DMI from FY25O-29F at €1.3m per site (incl. upfront + refurb cost). €8-9m pa in FY26-27 and €15m pa in FY28-29.  
+Relatively high fixed costs including a significant rental expense – The majority of IMO’s sites (622, i.e. 87%) are leasehold and therefore rent represents a considerable fixed cost to the Business (c.€28.7m in LTM Jun-25). Understanding the typical lease terms, and applying reasonable rental price assumptions in the Plan will be important.
+Mitigants:
+Rent cost per site has increased at 4.7% CAGR between FY22 and LTM Jun-25, growing grom €35.6k to €40.0k. This has tracked behind revenue CAGR over the period of 6.0%. The deal team will review the typical rental lease terms and forecast assumptions. Lease expiry waterfall will be assessed in next stage, and we understand One Rock is spending significant time going through each lease up for renewal in the coming years with management.
+    Para[0]: Inflationary exposure – IMO is exposed to inflationary pressures on both variable costs (e.g. commissions, utilities and detergents) and fixed costs (rent and overheads), hence important to assess ability to passthrough any related price increases to consumers, as price is an important KPC.
+    Para[1]: Mitigants 
+    Para[2]: RPW has increased in each consecutive year the DT has been able to gather data. In the post-C19 period, it has increased from €6.8 (FY22) to €8.8 (LTM Jun-25), representing a 10.9% CAGR. However, it should be noted that the recent RPW uplifts are underpinned by investments into rebranding and renovation, particularly to support the programme mix premiumization.
+    Para[3]: The group did experience variable input cost inflation of 11.4% in the period, leading to a decline in gross margin from 66.6% to 64.5%, however the site-level EBITDA margin held steady in the 43-44% range throughout the period.
+    Para[4]: Pricing analysis from BCG suggests further room to increase prices to consumers, with ‘bargain prices’ noted by customers on average at €7.69, vs. IMO ecowash price of €6.96, and a willingness of consumers to trade-up to higher quality washes evidenced in the historical period.
+    Para[5]: Competitive landscape – following Carlyle’s investment in 2006 there was a steep increase is single-site HCW operators in the UK, which had a detrimental impact on the business. Key to understand current competitive trends across core geographies, including from supermarkets/fuel retailers, and how IMO is positioned.
+    Para[6]: Mitigants
+    Para[7]: In the UK, the Car Wash Association estimates the number of hand car washes has reduced from c.20k sites in 2018, to c.5k sites in 2024, following more stringent labour regulations. The pricing of HCWs are expected to stabilise or increase further given constraints being placed on cost items (e.g., minimum wage requirements, tax evasion, etc.) with volume shift in favour of other wash types, which should be beneficial for IMO.
+    Para[8]: IMO currently has 60 sites at three key grocery retail partners (Tesco, Asda and Sainsbury’s) with a further 17 sites being planned. Benefits to retailers include rent compensation, together with variable compensation from wash volumes and potential to drive further store footfall. Operating car washes is deemed as non-core for retailers, who currently only offer in-bay/jet wash options at selected sites, in partnerships with OEMs however these do not offer the same throughput and related footfall to stores benefits as a tunnel wash can provide.
+    Para[9]: Capex Requirements – The business has seen significant growth capex investment since of historical investment in sites and ongoing capex needs, key to assess ROI on growth capex and ensure sufficient coverage of maintenance capex spend in the plan.
+    Para[10]: Renovation capex: Since FY22A, over 90% of the sites have been renovated, with renovation capex of €77m invested. The renovation primarily related to i) spend and projects to drive consistency of IMO branding across all sites and improve external presentation of sites and ii) spend to improve quality of machinery over and above external site presentation. This was considered a one-off investment and not part of a repeatable program. Average ROI on german sites was estimated at c.15% for FY23A and DY24A renovations and c.32% for UK renovations. The business is forecasting a further €11.5m of renovation capex in FY25O, following which the program will be complete. 
+    Para[11]: Maintenance capex: forecast spend of €57m over the from FY25O-29F (€17k per site p.a. on avg), which translates to c.€7m in FY25O and €12-13m p.a. thereafter. Management view the plan as conservative, including a higher level of consistent maintenance capex to avoid the need for ‘catch up’ capex. 
+    Para[12]: Greenfield and acquisition capex: €5-6m p.a. spend on greenfield capex for 17 new sites over the forecast (€1.5m investment per site). The plan also assumes 30 sites are acquired in Germany and 11 in DMI from FY25O-29F at €1.3m per site (incl. upfront + refurb cost). €8-9m pa in FY26-27 and €15m pa in FY28-29.  
+    Para[13]: Relatively high fixed costs including a significant rental expense – The majority of IMO’s sites (622, i.e. 87%) are leasehold and therefore rent represents a considerable fixed cost to the Business (c.€28.7m in LTM Jun-25). Understanding the typical lease terms, and applying reasonable rental price assumptions in the Plan will be important.
+    Para[14]: Mitigants:
+    Para[15]: Rent cost per site has increased at 4.7% CAGR between FY22 and LTM Jun-25, growing grom €35.6k to €40.0k. This has tracked behind revenue CAGR over the period of 6.0%. The deal team will review the typical rental lease terms and forecast assumptions. Lease expiry waterfall will be assessed in next stage, and we understand One Rock is spending significant time going through each lease up for renewal in the coming years with management.
+  Shape[2]: name='TextBox 8' type=TEXT_BOX (17)
+    [TextFrame] full_text: MdJ
+    Para[0]: MdJ
+  Shape[3]: name='TextBox 3' type=TEXT_BOX (17)
+    [TextFrame] full_text: Competitive threat from existing players and new entrants – Competition has increased in the UK in recent years predominately from commercial hand car washes (48% of competitors to IMO’s UK sites). IMO also faces automated competition in the UK from supermarket chains (i.e. Tesco, Morrisons etc) and petrol station operators (BP, Total, Texaco, Shell etc) who have more sites than IMO. There is a risk these competitors could roll out more sites and increase competition. The UK automatic car wash sector declined by 2.8% p.a. between 2008-2011 driven by petrol forecourt closures. By type of operator, the conveyor market declined least in this period at c.1% p.a. Competition clearly is one and how we are competing vs. hand car washes which effectively helped put the business into a restructuring in 2009. Really interesting that it was not the GFC but the combination of wet weather, poor IO management and hand wash booming (and despite all of that we still generated £35m ebitda...) that broke it. Feels like all of that should be well handled now.
+Mitigant: IMO is the only national standalone conveyor operator in the UK. Petrol forecourt and supermarket sites are more expensive than IMO (c.£3-4 vs. £2) and focus on ‘roll over’ sites which have less capacity and ability to meet peak demand than conveyor operators. Management have assumed UK sites decline from 291 at Dec 11 to 260 in FY16 through the disposal of underperforming sites. IMO faces less competition in its core German market (5x nearest competitor on # of sites) where there are restrictions on hand washing. Any significant expansion plans of competitors in the UK or Germany would require a substantial capital investment.
+    Para[0]: Competitive threat from existing players and new entrants – Competition has increased in the UK in recent years predominately from commercial hand car washes (48% of competitors to IMO’s UK sites). IMO also faces automated competition in the UK from supermarket chains (i.e. Tesco, Morrisons etc) and petrol station operators (BP, Total, Texaco, Shell etc) who have more sites than IMO. There is a risk these competitors could roll out more sites and increase competition. The UK automatic car wash sector declined by 2.8% p.a. between 2008-2011 driven by petrol forecourt closures. By type of operator, the conveyor market declined least in this period at c.1% p.a. Competition clearly is one and how we are competing vs. hand car washes which effectively helped put the business into a restructuring in 2009. Really interesting that it was not the GFC but the combination of wet weather, poor IO management and hand wash booming (and despite all of that we still generated £35m ebitda...) that broke it. Feels like all of that should be well handled now.
+    Para[1]: Mitigant: IMO is the only national standalone conveyor operator in the UK. Petrol forecourt and supermarket sites are more expensive than IMO (c.£3-4 vs. £2) and focus on ‘roll over’ sites which have less capacity and ability to meet peak demand than conveyor operators. Management have assumed UK sites decline from 291 at Dec 11 to 260 in FY16 through the disposal of underperforming sites. IMO faces less competition in its core German market (5x nearest competitor on # of sites) where there are restrictions on hand washing. Any significant expansion plans of competitors in the UK or Germany would require a substantial capital investment.
+
+================================================================================
+SLIDE 9
+================================================================================
+  Layout: Title and Content
+  Shapes on slide: 4
+  Shape[0]: name='Title 1' type=PLACEHOLDER (14)
+    [TextFrame] full_text: Key Due Diligence Items (3/3)
+    Para[0]: Key Due Diligence Items (3/3)
+  Shape[1]: name='Rectangle 6' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: ESG – Potential issues relating to (1) labour, (2) water use and (3) chemical pollution
+(1) Labour Practices: Car washing is considered a high-risk industry for labour exploitation and human rights violations, however most documented labour abuses occur in hand car washes. According to RepRisk, several car wash businesses in the US and UK have faced significant fines for violations such as failure to pay minimum wage, wage theft, and denial of overtime. Notably, the UK’s Modern Slavery Helpline recorded 194 cases related to car wash labour exploitation in 2017, accounting for 27% of all such cases that year. 
+Mitigants
+The deal team will seek to confirm that all workers are paid at or above legal wage thresholds. There is one reported case against an IMO entity in the UK involving unfair dismissal, but this was dismissed by the court. Deal team will look to gain comfort around control of labour practices given the IO model and governance around this. Notably, IMO has published a Modern Slavery Statement referencing its Anti-Slavery and Human Trafficking Policy, as well as a Grievance Policy.
+(2) Water Usage: Car washes consume substantial volumes of water. However, commercial operations, particularly tunnel washes, tend to be more water-efficient than manual or self-service methods, albeit they may produce more CO₂ due to electricity and heating requirements.
+Mitigants
+On average IMO uses 30OL of water per wash, of which 60L is fresh water and 240L is recycled wastewater. IMOs tunnel technology allows for 80% of the water used to be recycled. This compares to 120L of water per wash for hand wash competitors, all of which is freshwater. IMO is in the process of rolling out new nozzles to further reduce water usage. 
+Notably IMO out-of-hours boiler us is in the process of being eliminated to reduce energy wastage. IMO is also testing solar panels on car wash sites, warehouses and offices with 4 sites currently live (3 DE, 1 UK). 
+(3) Chemical Pollution: Cleaning agents can pose environmental and health risks if not properly managed, particularly through wastewater discharge
+Mitigants
+IMO purchases bespoke car wash chemicals from a single supplier. Notably they recently changed supplier to Washtec, with low switching costs and several price competitive options available. Washtec reportedly supplies easily degradable and more environmentally friendly car wash chemicals. The usage of chemicals is monitored to minimise waste. 
+Deal team will seek to ascertain if there is a designated individual responsible for ensuring adherence to local wastewater disposal regulations (e.g., UK Environmental Regulations), as well as ascertain how chemicals are filtered before entering the wastewater system. 
+Other
+Carve out and related standalone costs (DT note that IMO operates on a largely standalone basis with limited complexity / standalone costs required, which remain to be diligenced in the next stage)
+Lease expiry waterfall
+RepRisk – checked and no issues noted
+FX – the group reports in Euros and does not hedge FX risk. Germany and the UK are IMOs two largest markets with operations in other Eurozone countries Australia. There is a natural FX hedge within each country, with local revenues and costs in the same currency.
+    Para[0]: ESG – Potential issues relating to (1) labour, (2) water use and (3) chemical pollution
+    Para[1]: (1) Labour Practices: Car washing is considered a high-risk industry for labour exploitation and human rights violations, however most documented labour abuses occur in hand car washes. According to RepRisk, several car wash businesses in the US and UK have faced significant fines for violations such as failure to pay minimum wage, wage theft, and denial of overtime. Notably, the UK’s Modern Slavery Helpline recorded 194 cases related to car wash labour exploitation in 2017, accounting for 27% of all such cases that year. 
+    Para[2]: Mitigants
+    Para[3]: The deal team will seek to confirm that all workers are paid at or above legal wage thresholds. There is one reported case against an IMO entity in the UK involving unfair dismissal, but this was dismissed by the court. Deal team will look to gain comfort around control of labour practices given the IO model and governance around this. Notably, IMO has published a Modern Slavery Statement referencing its Anti-Slavery and Human Trafficking Policy, as well as a Grievance Policy.
+    Para[4]: (2) Water Usage: Car washes consume substantial volumes of water. However, commercial operations, particularly tunnel washes, tend to be more water-efficient than manual or self-service methods, albeit they may produce more CO₂ due to electricity and heating requirements.
+    Para[5]: Mitigants
+    Para[6]: On average IMO uses 30OL of water per wash, of which 60L is fresh water and 240L is recycled wastewater. IMOs tunnel technology allows for 80% of the water used to be recycled. This compares to 120L of water per wash for hand wash competitors, all of which is freshwater. IMO is in the process of rolling out new nozzles to further reduce water usage. 
+    Para[7]: Notably IMO out-of-hours boiler us is in the process of being eliminated to reduce energy wastage. IMO is also testing solar panels on car wash sites, warehouses and offices with 4 sites currently live (3 DE, 1 UK). 
+    Para[8]: (3) Chemical Pollution: Cleaning agents can pose environmental and health risks if not properly managed, particularly through wastewater discharge
+    Para[9]: Mitigants
+    Para[10]: IMO purchases bespoke car wash chemicals from a single supplier. Notably they recently changed supplier to Washtec, with low switching costs and several price competitive options available. Washtec reportedly supplies easily degradable and more environmentally friendly car wash chemicals. The usage of chemicals is monitored to minimise waste. 
+    Para[11]: Deal team will seek to ascertain if there is a designated individual responsible for ensuring adherence to local wastewater disposal regulations (e.g., UK Environmental Regulations), as well as ascertain how chemicals are filtered before entering the wastewater system. 
+    Para[12]: Other
+    Para[13]: Carve out and related standalone costs (DT note that IMO operates on a largely standalone basis with limited complexity / standalone costs required, which remain to be diligenced in the next stage)
+    Para[14]: Lease expiry waterfall
+    Para[15]: RepRisk – checked and no issues noted
+    Para[16]: FX – the group reports in Euros and does not hedge FX risk. Germany and the UK are IMOs two largest markets with operations in other Eurozone countries Australia. There is a natural FX hedge within each country, with local revenues and costs in the same currency.  
+  Shape[2]: name='TextBox 8' type=TEXT_BOX (17)
+    [TextFrame] full_text: MdJ
+    Para[0]: MdJ
+  Shape[3]: name='TextBox 3' type=TEXT_BOX (17)
+    [TextFrame] full_text: Competitive threat from existing players and new entrants – Competition has increased in the UK in recent years predominately from commercial hand car washes (48% of competitors to IMO’s UK sites). IMO also faces automated competition in the UK from supermarket chains (i.e. Tesco, Morrisons etc) and petrol station operators (BP, Total, Texaco, Shell etc) who have more sites than IMO. There is a risk these competitors could roll out more sites and increase competition. The UK automatic car wash sector declined by 2.8% p.a. between 2008-2011 driven by petrol forecourt closures. By type of operator, the conveyor market declined least in this period at c.1% p.a. Competition clearly is one and how we are competing vs. hand car washes which effectively helped put the business into a restructuring in 2009. Really interesting that it was not the GFC but the combination of wet weather, poor IO management and hand wash booming (and despite all of that we still generated £35m ebitda...) that broke it. Feels like all of that should be well handled now.
+Mitigant: IMO is the only national standalone conveyor operator in the UK. Petrol forecourt and supermarket sites are more expensive than IMO (c.£3-4 vs. £2) and focus on ‘roll over’ sites which have less capacity and ability to meet peak demand than conveyor operators. Management have assumed UK sites decline from 291 at Dec 11 to 260 in FY16 through the disposal of underperforming sites. IMO faces less competition in its core German market (5x nearest competitor on # of sites) where there are restrictions on hand washing. Any significant expansion plans of competitors in the UK or Germany would require a substantial capital investment.
+    Para[0]: Competitive threat from existing players and new entrants – Competition has increased in the UK in recent years predominately from commercial hand car washes (48% of competitors to IMO’s UK sites). IMO also faces automated competition in the UK from supermarket chains (i.e. Tesco, Morrisons etc) and petrol station operators (BP, Total, Texaco, Shell etc) who have more sites than IMO. There is a risk these competitors could roll out more sites and increase competition. The UK automatic car wash sector declined by 2.8% p.a. between 2008-2011 driven by petrol forecourt closures. By type of operator, the conveyor market declined least in this period at c.1% p.a. Competition clearly is one and how we are competing vs. hand car washes which effectively helped put the business into a restructuring in 2009. Really interesting that it was not the GFC but the combination of wet weather, poor IO management and hand wash booming (and despite all of that we still generated £35m ebitda...) that broke it. Feels like all of that should be well handled now.
+    Para[1]: Mitigant: IMO is the only national standalone conveyor operator in the UK. Petrol forecourt and supermarket sites are more expensive than IMO (c.£3-4 vs. £2) and focus on ‘roll over’ sites which have less capacity and ability to meet peak demand than conveyor operators. Management have assumed UK sites decline from 291 at Dec 11 to 260 in FY16 through the disposal of underperforming sites. IMO faces less competition in its core German market (5x nearest competitor on # of sites) where there are restrictions on hand washing. Any significant expansion plans of competitors in the UK or Germany would require a substantial capital investment.
+
+================================================================================
+SLIDE 10
+================================================================================
+  Layout: Title and Content
+  Shapes on slide: 26
+  Shape[0]: name='Chart 5' type=CHART (3)
+    [Chart]
+      Chart type: DOUGHNUT (-4120)
+      Has title: False
+        Series[0]: name=%
+          Values: ['0.39', '0.37', '0.24']
+        Category labels: ['UK', 'Germany', 'DMI']
+  Shape[1]: name='Rectangle 6' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: IMO Car Wash is the world’s leading tunnel car wash business, with 720 locations, operating an express-service style tunnel car wash in standalone high-density residential areas (63%) and co-located retail sites (37%). They mainly operate in the UK (39%) and Germany (37%).
+Tunnel wash differs from other options, such as in-bay, jet and hand-wash, as it offers lower wait times (i.e., increased throughput), low labour costs (1-2 operators per site), and increased water recycling with lower water use.
+Service: IMO offers a broad product portfolio menu with increased share of premium washes since FY22A (+7ppts):
+Premium (23% LTM25A) offering Rain Guard, Ultra HD and Ceramic XTR programmes ranging from £13-£20.
+Mid-range (35%) offer includes total wax and Diamond programmes from £10-£11.
+Basic (41%) offering Eco-wash, Eco-plus and Triple Foam, from £6-£8.
+IMO’s site portfolio includes 87% leasehold and 13% freehold with co-located retailers rarely switching car wash provider, giving IMO autonomy and control of operations with rent increases in line with inflation and minimal exposure to volume-linked lease terms.
+IMO sites are managed by self-employed operators under an independent operator (IO) model, who are paid based on the number of washes performed. The majority of IOs have been with IMO for 5+ years and are incentivised through the commission model to sell higher price menu items and they have full autonomy to offer e.g. valet service. The benefit to IMO is margin protection and increased resiliency as this increases the variable cost structure, reducing exposure to labour costs of site workers.
+Value proposition: On top of the classic drive-up offering, in 2017 IMO introduced a digital platform (recently revamped), including new app enhancements (e.g., contactless payment, reward stamp), driving increased adoption of Quick Pay (+34%) leading to +14% RPW versus average traditional drive-up. In app bundling drives higher loyalty to IMO sites vs other local competitors. 
+A rebranding and renovation program from 2021-2024 saw +€100m in successful site renovations and rebranding across the IMO portfolio (30% and 16% ROI in UK and Germany, respectively), driving increased profitability (i.e., EBITDA per site increasing by +6.5% CAGR ’21-’25)
+IMO has benefited from strong metrics (see pg. 17) with Adj. EBITDA growing at +4.8% CAGR ’99-’25O and +3.6% CAGR in UK and Germany, respectively. Also, despite volumes declining across all geographies, RPW has grown by +9.1% CAGR ’19-’25O and +6.0% CAGR in UK and Germany, respectively, highlighting efforts to exit loss-making sites and introduce premium wash options (e.g., Ceramic XTR offers £6 uplift per wash).
+    Para[0]: IMO Car Wash is the world’s leading tunnel car wash business, with 720 locations, operating an express-service style tunnel car wash in standalone high-density residential areas (63%) and co-located retail sites (37%). They mainly operate in the UK (39%) and Germany (37%).
+    Para[1]: Tunnel wash differs from other options, such as in-bay, jet and hand-wash, as it offers lower wait times (i.e., increased throughput), low labour costs (1-2 operators per site), and increased water recycling with lower water use.
+    Para[2]: Service: IMO offers a broad product portfolio menu with increased share of premium washes since FY22A (+7ppts):
+    Para[3]: Premium (23% LTM25A) offering Rain Guard, Ultra HD and Ceramic XTR programmes ranging from £13-£20.
+    Para[4]: Mid-range (35%) offer includes total wax and Diamond programmes from £10-£11.
+    Para[5]: Basic (41%) offering Eco-wash, Eco-plus and Triple Foam, from £6-£8.
+    Para[6]: IMO’s site portfolio includes 87% leasehold and 13% freehold with co-located retailers rarely switching car wash provider, giving IMO autonomy and control of operations with rent increases in line with inflation and minimal exposure to volume-linked lease terms.
+    Para[7]: IMO sites are managed by self-employed operators under an independent operator (IO) model, who are paid based on the number of washes performed. The majority of IOs have been with IMO for 5+ years and are incentivised through the commission model to sell higher price menu items and they have full autonomy to offer e.g. valet service. The benefit to IMO is margin protection and increased resiliency as this increases the variable cost structure, reducing exposure to labour costs of site workers.
+    Para[8]: Value proposition: On top of the classic drive-up offering, in 2017 IMO introduced a digital platform (recently revamped), including new app enhancements (e.g., contactless payment, reward stamp), driving increased adoption of Quick Pay (+34%) leading to +14% RPW versus average traditional drive-up. In app bundling drives higher loyalty to IMO sites vs other local competitors. 
+    Para[9]: A rebranding and renovation program from 2021-2024 saw +€100m in successful site renovations and rebranding across the IMO portfolio (30% and 16% ROI in UK and Germany, respectively), driving increased profitability (i.e., EBITDA per site increasing by +6.5% CAGR ’21-’25)
+    Para[10]: IMO has benefited from strong metrics (see pg. 17) with Adj. EBITDA growing at +4.8% CAGR ’99-’25O and +3.6% CAGR in UK and Germany, respectively. Also, despite volumes declining across all geographies, RPW has grown by +9.1% CAGR ’19-’25O and +6.0% CAGR in UK and Germany, respectively, highlighting efforts to exit loss-making sites and introduce premium wash options (e.g., Ceramic XTR offers £6 uplift per wash). 
+  Shape[2]: name='Title 1' type=TEXT_BOX (17)
+    [TextFrame] full_text: Revenue by geography
+    Para[0]: Revenue by geography
+  Shape[3]: name='Oval 24' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: ’25O Revenue
+€216m
+    Para[0]: ’25O Revenue
+    Para[1]: €216m
+  Shape[4]: name='Title 1' type=TEXT_BOX (17)
+    [TextFrame] full_text: Company Overview
+    Para[0]: Company Overview
+  Shape[5]: name='Rectangle 7' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: Revenue and Volume Overview
+    Para[0]: Revenue and Volume Overview
+  Shape[6]: name='TextBox 55' type=TEXT_BOX (17)
+    [TextFrame] full_text: Source: EY VDD
+    Para[0]: Source: EY VDD
+  Shape[7]: name='TextBox 56' type=TEXT_BOX (17)
+    [TextFrame] full_text: Source: Rothschild &Co. IM
+    Para[0]: Source: Rothschild &Co. IM
+  Shape[8]: name='TextBox 4' type=TEXT_BOX (17)
+    [TextFrame] full_text: SM
+    Para[0]: SM
+  Shape[9]: name='Picture 26' type=PICTURE (13)
+  Shape[10]: name='Rectangle 27' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: Geographic Presence
+    Para[0]: Geographic Presence
+  Shape[11]: name='Chart 62' type=CHART (3)
+    [Chart]
+      Chart type: COLUMN_STACKED (52)
+      Has title: False
+        Series[0]: name=Introductory
+          Values: ['0.48', '0.45', '0.43', '0.41']
+        Series[1]: name=Mid-range
+          Values: ['0.35', '0.37', '0.36', '0.35']
+        Series[2]: name=Premium
+          Values: ['0.16', '0.18', '0.21', '0.23']
+        Category labels: ['FY22A', 'FY23A', 'FY24A', 'LTM25A']
+  Shape[12]: name='TextBox 57' type=TEXT_BOX (17)
+    [TextFrame] full_text: Source: EY VCDD
+    Para[0]: Source: EY VCDD
+  Shape[13]: name='Title 1' type=TEXT_BOX (17)
+    [TextFrame] full_text: Programme-mix by volume (Group)
+    Para[0]: Programme-mix by volume (Group)
+  Shape[14]: name='Rectangle 64' type=AUTO_SHAPE (1)
+  Shape[15]: name='Title 1' type=TEXT_BOX (17)
+    [TextFrame] full_text: Premiumisation
+    Para[0]: Premiumisation 
+  Shape[16]: name='Oval 66' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: 1
+    Para[0]: 1
+  Shape[17]: name='Oval 67' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: 1
+    Para[0]: 1
+  Shape[18]: name='Group 71' type=GROUP (6)
+    [Group shape — iterating children]
+    Shape[18.0]: name='Picture 69' type=PICTURE (13)
+    Shape[18.1]: name='Title 1' type=TEXT_BOX (17)
+      [TextFrame] full_text: IO Commission Model
+      Para[0]: IO Commission Model
+  Shape[19]: name='Rectangle 2' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: Remove the elipses. This doesn’t flow too well. Do we even need bullet #2?
+    Para[0]: Remove the elipses. This doesn’t flow too well. Do we even need bullet #2?
+  Shape[20]: name='Rectangle 3' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: Can we rather call it site level EBITDA margin? Just a bit less wordy
+    Para[0]: Can we rather call it site level EBITDA margin? Just a bit less wordy
+  Shape[21]: name='Rectangle 8' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: Typical IMO site layout
+    Para[0]: Typical IMO site layout
+  Shape[22]: name='Group 14' type=GROUP (6)
+    [Group shape — iterating children]
+    Shape[22.0]: name='Picture 10' type=PICTURE (13)
+    Shape[22.1]: name='Rectangle 12' type=AUTO_SHAPE (1)
+    Shape[22.2]: name='Rectangle 13' type=AUTO_SHAPE (1)
+  Shape[23]: name='Oval 15' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: 2
+    Para[0]: 2
+  Shape[24]: name='Oval 16' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: 2
+    Para[0]: 2
+  Shape[25]: name='Picture 17' type=PICTURE (13)
+
+================================================================================
+SLIDE 11
+================================================================================
+  Layout: Title and Content
+  Shapes on slide: 24
+  Shape[0]: name='Title 6' type=TEXT_BOX (17)
+    [TextFrame] full_text: Market Overview
+    Para[0]: Market Overview
+  Shape[1]: name='TextBox 11' type=TEXT_BOX (17)
+    [TextFrame] full_text: Overview
+IMO addresses a car wash market valued at €6.6bn across its geographies (+7% CAGR ’21-’25) and operates in the €1bn tunnels segment (+6% CAGR ’21-’25).
+IMO’s addressable car wash market and the tunnel segment are forecasted to grow at 4% and 5% CAGR ’25-’29, respectively, mainly driven by low-single-digit volume growth and a positive mix towards higher price-point washes.
+IMO’s presence in secondary markets offers additional areas for growth, with the market growing at +5% CAGR ’21-’25 and forecasted to continue growing at this rate driven by (i) positive dynamics in propensity to wash across eastern Europe and (ii) attractive pricing dynamics in France and Australia.
+UK Market
+IMOs top market is the UK, with tunnel washing representing 8% of the €1.2bn UK car wash market. The tunnel segment has grown at +8% CAGR ’21-’25 thanks to an increases in premium wash programs. 
+Value drivers: average price per wash across all formats have increased by +13.6% p.a. ’21-’25, thanks to base price increases above inflation and mix shift towards higher price-point washes.
+UK market volumes recently declined by -15% in 2024 due to wet weather conditions but have experienced growth since 2017 data in the DD.
+Volume drivers: UK car parc is growing at c. 1.0% p.a. while new UK car registrations remain stable. Volumes in the tunnel segment have increased thanks to more stringent regulation on illegal hand car washes, benefitting legitimate operators (e.g., IMO).
+German Market
+IMO’s second most important market is valued at €2.3bn (+6% CAGR ’21-’25), with the tunnel segment being significantly more saturated and competitive in Germany versus the UK, representing 19% of the German market and growing by +6% CAGR ’21-’25.
+Value drivers: average price per wash has increased historically by +4.1% p.a., reflecting the more mature market in Germany vs. UK.
+German tunnel markets have grown by +2% CAGR ’21-’25 thanks to strong cultural tradition of habitual car washing, even during very wet conditions.
+Volume drivers: German car parc growing at 0.6% p.a. with 96% of German car owners washing their cars (among highest levels in Europe). Volumes have also recently benefitted from strict laws prohibiting home washing, driving volumes into the commercial market.
+    Para[0]: Overview
+    Para[1]: IMO addresses a car wash market valued at €6.6bn across its geographies (+7% CAGR ’21-’25) and operates in the €1bn tunnels segment (+6% CAGR ’21-’25).
+    Para[2]: IMO’s addressable car wash market and the tunnel segment are forecasted to grow at 4% and 5% CAGR ’25-’29, respectively, mainly driven by low-single-digit volume growth and a positive mix towards higher price-point washes.
+    Para[3]: IMO’s presence in secondary markets offers additional areas for growth, with the market growing at +5% CAGR ’21-’25 and forecasted to continue growing at this rate driven by (i) positive dynamics in propensity to wash across eastern Europe and (ii) attractive pricing dynamics in France and Australia.
+    Para[4]: UK Market
+    Para[5]: IMOs top market is the UK, with tunnel washing representing 8% of the €1.2bn UK car wash market. The tunnel segment has grown at +8% CAGR ’21-’25 thanks to an increases in premium wash programs. 
+    Para[6]: Value drivers: average price per wash across all formats have increased by +13.6% p.a. ’21-’25, thanks to base price increases above inflation and mix shift towards higher price-point washes.
+    Para[7]: UK market volumes recently declined by -15% in 2024 due to wet weather conditions but have experienced growth since 2017 data in the DD.
+    Para[8]: Volume drivers: UK car parc is growing at c. 1.0% p.a. while new UK car registrations remain stable. Volumes in the tunnel segment have increased thanks to more stringent regulation on illegal hand car washes, benefitting legitimate operators (e.g., IMO).
+    Para[9]: German Market
+    Para[10]: IMO’s second most important market is valued at €2.3bn (+6% CAGR ’21-’25), with the tunnel segment being significantly more saturated and competitive in Germany versus the UK, representing 19% of the German market and growing by +6% CAGR ’21-’25.
+    Para[11]: Value drivers: average price per wash has increased historically by +4.1% p.a., reflecting the more mature market in Germany vs. UK.
+    Para[12]: German tunnel markets have grown by +2% CAGR ’21-’25 thanks to strong cultural tradition of habitual car washing, even during very wet conditions.
+    Para[13]: Volume drivers: German car parc growing at 0.6% p.a. with 96% of German car owners washing their cars (among highest levels in Europe). Volumes have also recently benefitted from strict laws prohibiting home washing, driving volumes into the commercial market.
+  Shape[2]: name='Oval 5' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: 1
+    Para[0]: 1
+  Shape[3]: name='Oval 10' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: 2
+    Para[0]: 2
+  Shape[4]: name='TextBox 3' type=TEXT_BOX (17)
+    [TextFrame] full_text: SM
+    Para[0]: SM
+  Shape[5]: name='Picture 17' type=PICTURE (13)
+  Shape[6]: name='Rectangle 4' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: Car wash market, all formats, by geography (€bn, 2017-2029F)
+    Para[0]: Car wash market, all formats, by geography (€bn, 2017-2029F)
+  Shape[7]: name='Rectangle 61' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: German Car Wash Market (€bn, 2017-2029F)
+    Para[0]: German Car Wash Market (€bn, 2017-2029F)
+  Shape[8]: name='Oval 7' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: 1
+    Para[0]: 1
+  Shape[9]: name='Picture 13' type=PICTURE (13)
+  Shape[10]: name='TextBox 22' type=TEXT_BOX (17)
+    [TextFrame] full_text: Source: BCG VCDD
+    Para[0]: Source: BCG VCDD
+  Shape[11]: name='Group 14' type=GROUP (6)
+    [Group shape — iterating children]
+    Shape[11.0]: name='Picture 15' type=PICTURE (13)
+    Shape[11.1]: name='Rectangle 23' type=AUTO_SHAPE (1)
+  Shape[12]: name='Picture 6' type=PICTURE (13)
+  Shape[13]: name='Oval 8' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: 1
+    Para[0]: 1
+  Shape[14]: name='TextBox 18' type=TEXT_BOX (17)
+    [TextFrame] full_text: Volume Drivers
+Growth in underlying car parc: 0.5%-1.5% p.a. across Germany, UK, France and Australia, and 1-2% in Hungry and Poland, mainly driven by robust car registrations of c. 1.7m p.a. since Covid.
+Penetration of commercial car washing: network quality and penetration of sites, driven by price efficiency of automatic vs. manual, further benefitting from labour regulations in hand-wash services.
+Penetration of tunnel car washes: tunnel volumes to increase as sites are added through IMO co-locations and historical relative share loss from HCW growth.
+Environmental awareness: professional washing, in particular tunnel washing, is materially better for the environment (e.g., 80% of IMO water usage recycled) and is influencing consumer choice.
+Weather impacts: fluctuations in short-term trading as dry and cold/snow conditions have positive impact on volumes, while rain/wet has negative impact on volumes, as consumers delay wash until dry weather. Overall, it has proven to have neutral impact on long term.
+Value Drivers
+Pricing increases: price increases of 10-20% in most core markets, having adjusted up due to inflation and some mix shift towards higher price-point washes.
+Premiumisation: investments in more premium wash offerings have drove some mix shift from lower-priced basic washes to other more expensive formats (e.g., IMO’s Ceramic XTR)
+    Para[0]: Volume Drivers
+    Para[1]: Growth in underlying car parc: 0.5%-1.5% p.a. across Germany, UK, France and Australia, and 1-2% in Hungry and Poland, mainly driven by robust car registrations of c. 1.7m p.a. since Covid.
+    Para[2]: Penetration of commercial car washing: network quality and penetration of sites, driven by price efficiency of automatic vs. manual, further benefitting from labour regulations in hand-wash services.
+    Para[3]: Penetration of tunnel car washes: tunnel volumes to increase as sites are added through IMO co-locations and historical relative share loss from HCW growth.
+    Para[4]: Environmental awareness: professional washing, in particular tunnel washing, is materially better for the environment (e.g., 80% of IMO water usage recycled) and is influencing consumer choice.
+    Para[5]: Weather impacts: fluctuations in short-term trading as dry and cold/snow conditions have positive impact on volumes, while rain/wet has negative impact on volumes, as consumers delay wash until dry weather. Overall, it has proven to have neutral impact on long term.
+    Para[6]: Value Drivers
+    Para[7]: Pricing increases: price increases of 10-20% in most core markets, having adjusted up due to inflation and some mix shift towards higher price-point washes.
+    Para[8]: Premiumisation: investments in more premium wash offerings have drove some mix shift from lower-priced basic washes to other more expensive formats (e.g., IMO’s Ceramic XTR)
+  Shape[15]: name='Rectangle 26' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: UK Car Wash Market (€bn, 2017-2029F)
+    Para[0]: UK Car Wash Market (€bn, 2017-2029F)
+  Shape[16]: name='Picture 28' type=PICTURE (13)
+  Shape[17]: name='Group 30' type=GROUP (6)
+    [Group shape — iterating children]
+    Shape[17.0]: name='Group 21' type=GROUP (6)
+      [Group shape — iterating children]
+      Shape[17.0.0]: name='TextBox 1' type=TEXT_BOX (17)
+        [TextFrame] full_text: Source: BCG VCDD
+        Para[0]: Source: BCG VCDD
+      Shape[17.0.1]: name='Picture 20' type=PICTURE (13)
+    Shape[17.1]: name='Rectangle 29' type=AUTO_SHAPE (1)
+  Shape[18]: name='Rectangle 31' type=AUTO_SHAPE (1)
+  Shape[19]: name='TextBox 32' type=TEXT_BOX (17)
+    [TextFrame] full_text: Source: BCG VCDD
+    Para[0]: Source: BCG VCDD
+  Shape[20]: name='Oval 36' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: 2
+    Para[0]: 2
+  Shape[21]: name='Oval 37' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: 3
+    Para[0]: 3
+  Shape[22]: name='Oval 38' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: 3
+    Para[0]: 3
+  Shape[23]: name='Oval 39' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: 2
+    Para[0]: 2
+
+================================================================================
+SLIDE 12
+================================================================================
+  Layout: Title and Content
+  Shapes on slide: 28
+  Shape[0]: name='Rectangle 1' type=AUTO_SHAPE (1)
+  Shape[1]: name='Title 10' type=PLACEHOLDER (14)
+    [TextFrame] full_text: Competitive Overview
+    Para[0]: Competitive Overview
+  Shape[2]: name='Content Placeholder 1' type=TEXT_BOX (17)
+    [TextFrame] full_text: Competitive Landscape: The market is composed of a wide range of competitors across four wash formats: tunnel, in-bay, self-service, and hand-wash. 
+IMO operates in the tunnel washing segment which uses multiple rotating brushes to clean the car as it moves through a conveyor chain.
+Competitive dynamics
+IMO is the number one player in tunnel-washing across the UK and Germany; however, competitive dynamics differ significantly between both geographies: 
+UK: IMO holds a 93% market share of the tunnel segment by number of sites, operating as the sole tunnel brand in the market with fragmented competition coming from other wash formats, including independent hand washes and franchisee-owned in-bay/self-serve washes.
+Germany: IMO holds 14% market share in a more competitive market environment, competing against a fragmented landscape of small operators and large tunnel specialists (e.g., Mr Wash). Self-serve and in-bay are prominent and operated by unbranded and/or independent operators while hand washes are uncommon due to strict environmental regulations.
+Key Purchasing Criteria: IMO has the highest score among key competitors, with the tunnels segment outperforming all other wash formats in the UK market and holding the highest NPS score of 23. Top KPCs include:
+Quality of car wash ranks first due to its technological sophistication and consistency (e.g., multi-stage coating application, water recycling).
+Price where tunnel wash is considered plays across the spectrum starting with basic entry-level washes from £6 up to more premium washes at £20 to cater for customer preferences.
+Ease of payment consumers prefer the convenience of cashless payment through credit card/app (e.g., 34% of B2C washes done through Quick Pay; IMO App development).
+Distance from home is a key determinant, as 80% of customer do not travel >15 minutes to wash their cars.
+    Para[0]: Competitive Landscape: The market is composed of a wide range of competitors across four wash formats: tunnel, in-bay, self-service, and hand-wash. 
+    Para[1]: IMO operates in the tunnel washing segment which uses multiple rotating brushes to clean the car as it moves through a conveyor chain.
+    Para[2]: Competitive dynamics
+    Para[3]: IMO is the number one player in tunnel-washing across the UK and Germany; however, competitive dynamics differ significantly between both geographies: 
+    Para[4]: UK: IMO holds a 93% market share of the tunnel segment by number of sites, operating as the sole tunnel brand in the market with fragmented competition coming from other wash formats, including independent hand washes and franchisee-owned in-bay/self-serve washes.
+    Para[5]: Germany: IMO holds 14% market share in a more competitive market environment, competing against a fragmented landscape of small operators and large tunnel specialists (e.g., Mr Wash). Self-serve and in-bay are prominent and operated by unbranded and/or independent operators while hand washes are uncommon due to strict environmental regulations.
+    Para[6]: Key Purchasing Criteria: IMO has the highest score among key competitors, with the tunnels segment outperforming all other wash formats in the UK market and holding the highest NPS score of 23. Top KPCs include:
+    Para[7]: Quality of car wash ranks first due to its technological sophistication and consistency (e.g., multi-stage coating application, water recycling).
+    Para[8]: Price where tunnel wash is considered plays across the spectrum starting with basic entry-level washes from £6 up to more premium washes at £20 to cater for customer preferences.
+    Para[9]: Ease of payment consumers prefer the convenience of cashless payment through credit card/app (e.g., 34% of B2C washes done through Quick Pay; IMO App development).
+    Para[10]: Distance from home is a key determinant, as 80% of customer do not travel >15 minutes to wash their cars.
+  Shape[3]: name='TextBox 11' type=TEXT_BOX (17)
+    [TextFrame] full_text: Source: EY VCDD
+    Para[0]: Source: EY VCDD
+  Shape[4]: name='Rectangle 3' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: Competitive Landscape
+    Para[0]: Competitive Landscape
+  Shape[5]: name='TextBox 2' type=TEXT_BOX (17)
+    [TextFrame] full_text: SM
+    Para[0]: SM
+  Shape[6]: name='Picture 14' type=PICTURE (13)
+  Shape[7]: name='Group 22' type=GROUP (6)
+    [Group shape — iterating children]
+    Shape[7.0]: name='Picture 16' type=PICTURE (13)
+    Shape[7.1]: name='Rectangle 18' type=AUTO_SHAPE (1)
+  Shape[8]: name='Picture 21' type=PICTURE (13)
+  Shape[9]: name='Rectangle 30' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: Market Share across UK and Germany
+    Para[0]: Market Share across UK and Germany
+  Shape[10]: name='TextBox 31' type=TEXT_BOX (17)
+    [TextFrame] full_text: Source: BCG VCDD
+    Para[0]: Source: BCG VCDD
+  Shape[11]: name='Group 34' type=GROUP (6)
+    [Group shape — iterating children]
+    Shape[11.0]: name='Picture 32' type=PICTURE (13)
+    Shape[11.1]: name='Picture 33' type=PICTURE (13)
+  Shape[12]: name='TextBox 44' type=TEXT_BOX (17)
+    [TextFrame] full_text: Source: BCG VCDD
+    Para[0]: Source: BCG VCDD
+  Shape[13]: name='Picture 47' type=PICTURE (13)
+  Shape[14]: name='Oval 48' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: 1
+    Para[0]: 1
+  Shape[15]: name='Oval 53' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: 1
+    Para[0]: 1
+  Shape[16]: name='Group 8' type=GROUP (6)
+    [Group shape — iterating children]
+    Shape[16.0]: name='Picture 5' type=PICTURE (13)
+    Shape[16.1]: name='Rectangle 7' type=AUTO_SHAPE (1)
+  Shape[17]: name='Picture 12' type=PICTURE (13)
+  Shape[18]: name='Rectangle 15' type=AUTO_SHAPE (1)
+  Shape[19]: name='Rectangle 17' type=AUTO_SHAPE (1)
+  Shape[20]: name='Content Placeholder 1' type=TEXT_BOX (17)
+    [TextFrame] full_text: Competitive Benchmarking
+    Para[0]: Competitive Benchmarking
+  Shape[21]: name='Oval 24' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: 2
+    Para[0]: 2
+  Shape[22]: name='Oval 26' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: 3
+    Para[0]: 3
+  Shape[23]: name='Oval 29' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: 3
+    Para[0]: 3
+  Shape[24]: name='Oval 35' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: 2
+    Para[0]: 2
+  Shape[25]: name='TextBox 36' type=TEXT_BOX (17)
+    [TextFrame] full_text: Source: BCG VCDD
+    Para[0]: Source: BCG VCDD
+  Shape[26]: name='TextBox 38' type=TEXT_BOX (17)
+    [TextFrame] full_text: Source: BCG VCDD
+    Para[0]: Source: BCG VCDD
+  Shape[27]: name='Rectangle 39' type=AUTO_SHAPE (1)
+
+================================================================================
+SLIDE 13
+================================================================================
+  Layout: Title and Content
+  Shapes on slide: 11
+  Shape[0]: name='Rectangle 7' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: KPIs: The Group has remained broadly stable at 720 sites but have increase revenue per site by +7.5% CAGR over the period to €300k. At the same time, average volumes per site declined slightly by -3.1%. This is explained by the +10.9% CAGR in RPW (Revenue per wash) which has improved to €8.8 per wash during the LTM period.
+Revenue (+7.3% CAGR ’22-’LTM) increased to €215.5m, primarily driven by:
+RPW (+10.9% CAGR) supported by (i) investment in site renovations/rebranding over the historical period, enabling strategic price increases across regions (e.g., £1 in UK from Jan-24, €0.50 in DMI from early FY24A), and (ii) programme mix premiumisation with intro of Ceramic XTR across sites and removal of cheapest programme from price list.
+Volume decline from FY22A-24A reflecting a strategic reset towards higher quality RPQ over discounted volumes, with growth returning in LTM Jun-25.
+Gross Profit (+6.0% CAGR ’22-’LTM)
+GM% contracted by -2.0ppts ’22A-’LTM driven by increase in variable costs, from higher increases in utility prices coupled with mix shift towards premium wash programmes.
+Site-level EBITDA (+6.6% CAGR ’22-’LTM) increased to €93.7m with margin % remaining broadly stable, reflecting IMO’s ability to pass-through input cost increases.
+PF Adj. Standalone EBITDA reached €63.4m in FY25F representing adjustments for legal fees related to new sites opened (+€0.2m) and over-accrued water provisions (+€0.3m), offset by standalone costs of -€1.3m, relating to finance, insurance, HR and IT costs.
+Cashflows – (Adj. CFS on a constant currency basis)
+Working capital inflow of €6.3m related to stock decreases and increased accruals mainly reflecting an increase in UK VAT payable due to timing.
+Maintenance capex averaged -4% of revenues, representing works on building structures and other non-car wash machinery.
+Total growth capex is mainly composed of;
+Renovations: reached -€31.3m in FY23A driven by Project Lite which unified the group under the single IMP brand (e.g., standardise signage and menu boards).
+Project: related to the installation of Ceramic XTR in existing sites in FY23A.
+New sites: 6 new sites in DMI added in FY23A and an additional 3 sites acquired in Germany with an average spend of c. €1m per site.
+    Para[0]: KPIs: The Group has remained broadly stable at 720 sites but have increase revenue per site by +7.5% CAGR over the period to €300k. At the same time, average volumes per site declined slightly by -3.1%. This is explained by the +10.9% CAGR in RPW (Revenue per wash) which has improved to €8.8 per wash during the LTM period.
+    Para[1]: Revenue (+7.3% CAGR ’22-’LTM) increased to €215.5m, primarily driven by:
+    Para[2]: RPW (+10.9% CAGR) supported by (i) investment in site renovations/rebranding over the historical period, enabling strategic price increases across regions (e.g., £1 in UK from Jan-24, €0.50 in DMI from early FY24A), and (ii) programme mix premiumisation with intro of Ceramic XTR across sites and removal of cheapest programme from price list.
+    Para[3]: Volume decline from FY22A-24A reflecting a strategic reset towards higher quality RPQ over discounted volumes, with growth returning in LTM Jun-25.
+    Para[4]: Gross Profit (+6.0% CAGR ’22-’LTM)
+    Para[5]: GM% contracted by -2.0ppts ’22A-’LTM driven by increase in variable costs, from higher increases in utility prices coupled with mix shift towards premium wash programmes.
+    Para[6]: Site-level EBITDA (+6.6% CAGR ’22-’LTM) increased to €93.7m with margin % remaining broadly stable, reflecting IMO’s ability to pass-through input cost increases.
+    Para[7]: PF Adj. Standalone EBITDA reached €63.4m in FY25F representing adjustments for legal fees related to new sites opened (+€0.2m) and over-accrued water provisions (+€0.3m), offset by standalone costs of -€1.3m, relating to finance, insurance, HR and IT costs.
+    Para[8]: Cashflows – (Adj. CFS on a constant currency basis)
+    Para[9]: Working capital inflow of €6.3m related to stock decreases and increased accruals mainly reflecting an increase in UK VAT payable due to timing.
+    Para[10]: Maintenance capex averaged -4% of revenues, representing works on building structures and other non-car wash machinery.
+    Para[11]: Total growth capex is mainly composed of;
+    Para[12]: Renovations: reached -€31.3m in FY23A driven by Project Lite which unified the group under the single IMP brand (e.g., standardise signage and menu boards).
+    Para[13]: Project: related to the installation of Ceramic XTR in existing sites in FY23A.
+    Para[14]: New sites: 6 new sites in DMI added in FY23A and an additional 3 sites acquired in Germany with an average spend of c. €1m per site.
+  Shape[1]: name='Title 10' type=TEXT_BOX (17)
+    [TextFrame] full_text: Financial Overview
+    Para[0]: Financial Overview
+  Shape[2]: name='TextBox 1' type=TEXT_BOX (17)
+    [TextFrame] full_text: SM
+    Para[0]: SM
+  Shape[3]: name='Rectangle 2' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: APPENDIX?
+    Para[0]: APPENDIX?
+  Shape[4]: name='Picture 10' type=PICTURE (13)
+  Shape[5]: name='Rectangle 6' type=AUTO_SHAPE (1)
+  Shape[6]: name='Rectangle 8' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: Structuring EBITDA
+    Para[0]: Structuring EBITDA
+  Shape[7]: name='Group 13' type=GROUP (6)
+    [Group shape — iterating children]
+    Shape[7.0]: name='Rectangle 20' type=AUTO_SHAPE (1)
+      [TextFrame] full_text: Revenue Bridge (FY22A-LTM Jun-25, €m)
+      Para[0]: Revenue Bridge (FY22A-LTM Jun-25, €m)
+    Shape[7.1]: name='Rectangle 27' type=AUTO_SHAPE (1)
+    Shape[7.2]: name='Rectangle 28' type=AUTO_SHAPE (1)
+    Shape[7.3]: name='Rectangle 29' type=AUTO_SHAPE (1)
+    Shape[7.4]: name='TextBox 9' type=TEXT_BOX (17)
+      [TextFrame] full_text: Source: EY VFDD
+      Para[0]: Source: EY VFDD
+  Shape[8]: name='Rectangle 12' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: Call out about volume decline but RPW increase
+
+Why Volume increase in FY24A
+    Para[0]: Call out about volume decline but RPW increase
+    Para[2]: Why Volume increase in FY24A
+  Shape[9]: name='TextBox 14' type=TEXT_BOX (17)
+    [TextFrame] full_text: Source: EY VFDD
+    Para[0]: Source: EY VFDD
+  Shape[10]: name='Rectangle 3' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: << Is this CAGR? 
+If so, would move it under the CAGR column on the right
+
+Can we also add a KPI for commission as a % of revenue?
+    Para[0]: << Is this CAGR? 
+    Para[1]: If so, would move it under the CAGR column on the right
+    Para[3]: Can we also add a KPI for commission as a % of revenue?
+
+================================================================================
+SLIDE 14
+================================================================================
+  Layout: Title_and_Content
+  Shapes on slide: 12
+  Shape[0]: name='Rectangle 15' type=AUTO_SHAPE (1)
+  Shape[1]: name='Rectangle 62' type=AUTO_SHAPE (1)
+  Shape[2]: name='Straight Connector 3' type=LINE (9)
+  Shape[3]: name='Title 2' type=PLACEHOLDER (14)
+    [TextFrame] full_text: Model Output – Management Case
+    Para[0]: Model Output – Management Case
+  Shape[4]: name='TextBox 9' type=TEXT_BOX (17)
+    [TextFrame] full_text: Note: Forward SONIA curve modelled through the forecast.
+    Para[0]: Note: Forward SONIA curve modelled through the forecast. 
+  Shape[5]: name='Rectangle 35' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: Assumed Closing Dec-25.
+    Para[0]: Assumed Closing Dec-25.
+  Shape[6]: name='Picture 13' type=PICTURE (13)
+  Shape[7]: name='Rectangle 1' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: Mgmt. Case + Ares Ext.
+FY250-29F represents Management forecast, while FY30F-31F uses Ares assumptions of +3% revenue growth, stable GM and EBITDA margin. CF items use Ares assumptions as of FY29F in line with Management forecast as a % of revenues.
+Revenue is forecasted to increase by +8.0% CAGRFY25-29 , driven by the following assumptions:
+RPW growth of 3.6% p.a. through base price increases, B2C digital penetration and mix premiumisation;
+Volume growth in existing sites of c. 1.8% p.a., supported by B2C digital initiatives and B2B ramp-up; and
+Footprint expansion with +59 new sites added across the UK, Germany and DMI.
+Gross margin to remain stable over the period driven by ability to pass-through input costs.
+Adj. EBITDA is expected to increase from €64.7m to €101.3m in FY29F, with margin improving by +4.5ppts, driven primarily by RPW-led revenue growth at existing sites, contributions from +59 sites, and operating leverage benefits. Underlying AUV and EBITDA assumptions for new sites are based on a 20-22% ROI at full maturity (Year 3).
+    Para[0]: Mgmt. Case + Ares Ext.
+    Para[1]: FY250-29F represents Management forecast, while FY30F-31F uses Ares assumptions of +3% revenue growth, stable GM and EBITDA margin. CF items use Ares assumptions as of FY29F in line with Management forecast as a % of revenues.
+    Para[2]: Revenue is forecasted to increase by +8.0% CAGRFY25-29 , driven by the following assumptions:
+    Para[3]: RPW growth of 3.6% p.a. through base price increases, B2C digital penetration and mix premiumisation;
+    Para[4]: Volume growth in existing sites of c. 1.8% p.a., supported by B2C digital initiatives and B2B ramp-up; and
+    Para[5]: Footprint expansion with +59 new sites added across the UK, Germany and DMI.
+    Para[6]: Gross margin to remain stable over the period driven by ability to pass-through input costs.
+    Para[7]: Adj. EBITDA is expected to increase from €64.7m to €101.3m in FY29F, with margin improving by +4.5ppts, driven primarily by RPW-led revenue growth at existing sites, contributions from +59 sites, and operating leverage benefits. Underlying AUV and EBITDA assumptions for new sites are based on a 20-22% ROI at full maturity (Year 3).
+  Shape[8]: name='Rectangle 5' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: NWC remains minimal over the forecast.
+Maintenance capex to increase versus historical period to ensure the estate operates at an optimal level and avoids the need for future “catch-up capex”.
+Growth capex – New sites forecasts the addition of 59 sites over the forecast, comprising of (i) 17 UK greenfield sites co-located with retail partners with c. €1.5m capex per site, (ii) c. 30 acquisitions in Germany with c. €1.3m capex per site, and (iii) c. 12 sites in DMI with c. €0.75-0.90m capex per site.
+    Para[0]: NWC remains minimal over the forecast.
+    Para[1]: Maintenance capex to increase versus historical period to ensure the estate operates at an optimal level and avoids the need for future “catch-up capex”.
+    Para[2]: Growth capex – New sites forecasts the addition of 59 sites over the forecast, comprising of (i) 17 UK greenfield sites co-located with retail partners with c. €1.5m capex per site, (ii) c. 30 acquisitions in Germany with c. €1.3m capex per site, and (iii) c. 12 sites in DMI with c. €0.75-0.90m capex per site.
+  Shape[9]: name='Rectangle 6' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: DSCR is >2.2x over the forecast, improving to +3.0x in FY29F. FCCR (EBITDAR / Rent + Interest) is also >2.1x and improving over the forecast.
+The Group has strong deleveraging of -0.3x p.a., giving us sufficient headroom over the forecast, with opening headroom at 35%.
+    Para[0]: DSCR is >2.2x over the forecast, improving to +3.0x in FY29F. FCCR (EBITDAR / Rent + Interest) is also >2.1x and improving over the forecast.
+    Para[1]: The Group has strong deleveraging of -0.3x p.a., giving us sufficient headroom over the forecast, with opening headroom at 35%.
+  Shape[10]: name='TextBox 7' type=TEXT_BOX (17)
+    [TextFrame] full_text: SM
+    Para[0]: SM
+  Shape[11]: name='Picture 14' type=PICTURE (13)
+
+================================================================================
+SLIDE 15
+================================================================================
+  Layout: Title_and_Content
+  Shapes on slide: 13
+  Shape[0]: name='Rectangle 5' type=AUTO_SHAPE (1)
+  Shape[1]: name='Rectangle 62' type=AUTO_SHAPE (1)
+  Shape[2]: name='Straight Connector 3' type=LINE (9)
+  Shape[3]: name='Title 2' type=PLACEHOLDER (14)
+    [TextFrame] full_text: Model Output – Illustrative Flat Case
+    Para[0]: Model Output – Illustrative Flat Case
+  Shape[4]: name='Rectangle 35' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: Assumed Closing Dec-25.
+    Para[0]: Assumed Closing Dec-25.
+  Shape[5]: name='Picture 8' type=PICTURE (13)
+  Shape[6]: name='TextBox 4' type=TEXT_BOX (17)
+    [TextFrame] full_text: SM
+    Para[0]: SM
+  Shape[7]: name='Rectangle 11' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: Illustrative Flat Case
+Represents flat case forecast in line with FY250 top-line and margin results. CF items use assumptions of FY25O as a % of revenues.
+Revenue is forecasted to remain flat at €216.9m over the forecast, assuming new additional site acquisitions and no growth in RPW versus FY25O
+Gross margin to remain flat at 65%.
+Adj. EBITDA to remain flat at €64.7m over the forecast, representing 29.8% margin.
+    Para[0]: Illustrative Flat Case
+    Para[1]: Represents flat case forecast in line with FY250 top-line and margin results. CF items use assumptions of FY25O as a % of revenues.
+    Para[2]: Revenue is forecasted to remain flat at €216.9m over the forecast, assuming new additional site acquisitions and no growth in RPW versus FY25O
+    Para[3]: Gross margin to remain flat at 65%.
+    Para[4]: Adj. EBITDA to remain flat at €64.7m over the forecast, representing 29.8% margin.
+  Shape[8]: name='Rectangle 12' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: DSCR is >2.5x over the forecast, while FCCR remains stable at c. 2.0x over the forecast.
+The Group continues strong deleveraging of -0.5x p.a., giving us sufficient headroom over the forecast.
+    Para[0]: DSCR is >2.5x over the forecast, while FCCR remains stable at c. 2.0x over the forecast.
+    Para[1]: The Group continues strong deleveraging of -0.5x p.a., giving us sufficient headroom over the forecast.
+  Shape[9]: name='Rectangle 13' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: NWC to remain at nil over the forecast.
+Maintenance capex assumed as a % of sales in line with FY25O, remaining flat at €7.0m over the forecast.
+    Para[0]: NWC to remain at nil over the forecast.
+    Para[1]: Maintenance capex assumed as a % of sales in line with FY25O, remaining flat at €7.0m over the forecast.
+  Shape[10]: name='TextBox 14' type=TEXT_BOX (17)
+    [TextFrame] full_text: Note: Forward SONIA curve modelled through the forecast.
+    Para[0]: Note: Forward SONIA curve modelled through the forecast. 
+  Shape[11]: name='Picture 16' type=PICTURE (13)
+  Shape[12]: name='Rectangle 17' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: TBU
+    Para[0]: TBU
+
+================================================================================
+SLIDE 16
+================================================================================
+  Layout: Title_and_Content
+  Shapes on slide: 1
+  Shape[0]: name='Rectangle 17' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: TBU
+    Para[0]: TBU
+
+================================================================================
+SLIDE 17
+================================================================================
+  Layout: Section_Divider_Abstract_Logo
+  Shapes on slide: 2
+  Shape[0]: name='Text Placeholder 1' type=PLACEHOLDER (14)
+    [TextFrame] full_text: Appendix
+    Para[0]: Appendix
+  Shape[1]: name='Text Placeholder 2' type=PLACEHOLDER (14)
+
+================================================================================
+SLIDE 18
+================================================================================
+  Layout: Title and Content
+  Shapes on slide: 5
+  Shape[0]: name='Title 1' type=TEXT_BOX (17)
+    [TextFrame] full_text: Appendix I – Long Term Financial Overview
+    Para[0]: Appendix I – Long Term Financial Overview
+  Shape[1]: name='TextBox 4' type=TEXT_BOX (17)
+    [TextFrame] full_text: SM
+    Para[0]: SM
+  Shape[2]: name='Picture 8' type=PICTURE (13)
+  Shape[3]: name='Rectangle 6' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: Key Takeaways
+Historically, there have been more sites, however, following several strategic transformation aiming at cutting loss-making sites, IMO currently operates 720 sites versus a high in 2008 of 916.
+Despite number of sites decreasing and volumes per site remaining relatively stable, revenue per site has increased significantly from €99.8k in 2002 to €269.7k, driven by a premiumisation of services. With the addition of Ceramic XTR, there has been a subsequent £6 uplift per wash. This has subsequently driven RPW to a historical high of €8.5, thanks to a greater proportion of premium washes and decreasing proportion of basic washes.
+XXX
+    Para[0]: Key Takeaways
+    Para[1]: Historically, there have been more sites, however, following several strategic transformation aiming at cutting loss-making sites, IMO currently operates 720 sites versus a high in 2008 of 916.
+    Para[2]: Despite number of sites decreasing and volumes per site remaining relatively stable, revenue per site has increased significantly from €99.8k in 2002 to €269.7k, driven by a premiumisation of services. With the addition of Ceramic XTR, there has been a subsequent £6 uplift per wash. This has subsequently driven RPW to a historical high of €8.5, thanks to a greater proportion of premium washes and decreasing proportion of basic washes.
+    Para[3]: XXX
+  Shape[4]: name='TextBox 1' type=TEXT_BOX (17)
+    [TextFrame] full_text: Source: Ares 2012 IMO Early Read, 2025 Rothschild & Co Lender Presentation and EY VFDD
+    Para[0]: Source: Ares 2012 IMO Early Read, 2025 Rothschild & Co Lender Presentation and EY VFDD
+
+================================================================================
+SLIDE 19
+================================================================================
+  Layout: Title and Content
+  Shapes on slide: 10
+  Shape[0]: name='Rectangle 12' type=AUTO_SHAPE (1)
+  Shape[1]: name='Title 1' type=PLACEHOLDER (14)
+    [TextFrame] full_text: Appendix II – Site by Site KPIs
+    Para[0]: Appendix II – Site by Site KPIs
+  Shape[2]: name='Picture 4' type=PICTURE (13)
+  Shape[3]: name='Picture 6' type=PICTURE (13)
+  Shape[4]: name='Picture 8' type=PICTURE (13)
+  Shape[5]: name='Rectangle 9' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: Group LTM Jun-25 volume performance by site
+    Para[0]: Group LTM Jun-25 volume performance by site
+  Shape[6]: name='Rectangle 10' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: Group LTM Jun-25 revenue performance by site
+    Para[0]: Group LTM Jun-25 revenue performance by site
+  Shape[7]: name='Rectangle 11' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: Group LTM Jun-25 4-Wall EBITDA performance by site
+    Para[0]: Group LTM Jun-25 4-Wall EBITDA performance by site
+  Shape[8]: name='Rectangle 13' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: Whilst the deal team will only receive detailed unit level performance in the next stage of diligence, the overview we have been provided to-date as illustrated on this page indicates a healthy site portfolio. 
+97% of sites yielding positive EBITDA and no significant concentration of highly profitable sites, that could be at risk in case leases were not renewed. There are 22 loss-making sites (comprising 11 in Germany and 11 in DMI) each generating an average loss of ~€15k.
+As of LTM-Jun25, the first quintile (top-performing sites) had an average site-level EBITDA of €271k (~51% margin), whilst the fifth quintile (bottom performers) averaged €34k (~22% margin).
+Individual site performance is mainly influenced by a combination of factors, including (i) location and customer dynamics, (ii) local competition, and (iii) local weather conditions.
+    Para[0]: Whilst the deal team will only receive detailed unit level performance in the next stage of diligence, the overview we have been provided to-date as illustrated on this page indicates a healthy site portfolio. 
+    Para[1]: 97% of sites yielding positive EBITDA and no significant concentration of highly profitable sites, that could be at risk in case leases were not renewed. There are 22 loss-making sites (comprising 11 in Germany and 11 in DMI) each generating an average loss of ~€15k.
+    Para[2]: As of LTM-Jun25, the first quintile (top-performing sites) had an average site-level EBITDA of €271k (~51% margin), whilst the fifth quintile (bottom performers) averaged €34k (~22% margin).
+    Para[3]: Individual site performance is mainly influenced by a combination of factors, including (i) location and customer dynamics, (ii) local competition, and (iii) local weather conditions. 
+  Shape[9]: name='Rectangle 14' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: Key Takeaways
+    Para[0]: Key Takeaways
+
+================================================================================
+SLIDE 20
+================================================================================
+  Layout: Title and Content
+  Shapes on slide: 4
+  Shape[0]: name='Rectangle 12' type=AUTO_SHAPE (1)
+  Shape[1]: name='Title 1' type=PLACEHOLDER (14)
+    [TextFrame] full_text: Appendix III – LTM Rolling Financials
+    Para[0]: Appendix III – LTM Rolling Financials
+  Shape[2]: name='Picture 3' type=PICTURE (13)
+  Shape[3]: name='Rectangle 7' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: YTG25F forecast is supported by rolling LTM trends to LTM Jun-25A, with a marginal increase in revenue expected to be more than offset by an increase in the overhead cost base, resulting in a lower EBITDA forecast relative to LTM Jun-25A.
+    Para[0]: YTG25F forecast is supported by rolling LTM trends to LTM Jun-25A, with a marginal increase in revenue expected to be more than offset by an increase in the overhead cost base, resulting in a lower EBITDA forecast relative to LTM Jun-25A.
+
+================================================================================
+SLIDE 21
+================================================================================
+  Layout: Title and Content
+  Shapes on slide: 9
+  Shape[0]: name='Title 10' type=TEXT_BOX (17)
+    [TextFrame] full_text: Appendix IV – Sponsor Overview | One Rock Capital Partners
+    Para[0]: Appendix IV – Sponsor Overview | One Rock Capital Partners
+  Shape[1]: name='TextBox 1' type=TEXT_BOX (17)
+    [TextFrame] full_text: SM
+    Para[0]: SM
+  Shape[2]: name='Rectangle 2' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: TBU
+    Para[0]: TBU
+  Shape[3]: name='TextBox 3' type=TEXT_BOX (17)
+    [TextFrame] full_text: One Rock Capital Partners
+One Rock Capital Partners is a US based operational focused/value investor. One Rock opened an office in London in early 2024 and now has 7 investment professionals (3-4 senior individuals). Ares has been building a relationship with One Rock over the last 1.5 years. 
+One Rock focuses on control-stake equity investments in North America and Europe, focusing on the (i) Chemicals and Process Industries, (ii) Food and Beverage manufacturing and Distribution, (iii) Specialty Manufacturing, and (iv) Business and Environmental Services industry.
+One Rock currently has 16 portfolio companies (a select few of which are presented to the right) and has realised 11 investments since 2013. The fund has significant experience in corporate carve outs, having completed >10 historically. 
+Fundraising
+One Rock has raised 3 buyout funds and in Oct-25 announced the closing of Fund IV with $4bn capital. 
+One Rock has consistently outperformed their fundraising target (e.g. Fund III target of $1.5bn closed at $2.0bn) off the back of solid returns. Fund I and Fund III have healthy net multiples >2.0x and IRR >25%
+As of the final closing, One Rock manages more than $10bn of cumulative capital commitments.
+Restructurings
+The deal team is aware of 3 historical restructurings in the One Rock US portfolio, including Robertshaw (acquired in 2018), Nexeo Plastics (2019) and Flexsys (2021). 
+Robertshaw, an appliance manufacturer, was acquired for $900m in 2018. CV-19 related supply chain issues hobbled the business and operational turnarounds failed, culminating in an LME transaction including uptiering of certain creditors which has been widely publicised. As such the deal team notes we should ensure tight documentation in place.
+Nexeo plastics, a global plastic distributor and also impacted by the weaker macro, completed an A&E with creditors (considered a distressed exchange) in Jun-25.  
+Flexsys, a supplier of rubber chemicals, saw weaker demand two product lines due to weaker macro. The company completed an exchange transaction in 2025, where they extended maturities and refinanced the capital structure.
+    Para[0]: One Rock Capital Partners
+    Para[1]: One Rock Capital Partners is a US based operational focused/value investor. One Rock opened an office in London in early 2024 and now has 7 investment professionals (3-4 senior individuals). Ares has been building a relationship with One Rock over the last 1.5 years. 
+    Para[2]: One Rock focuses on control-stake equity investments in North America and Europe, focusing on the (i) Chemicals and Process Industries, (ii) Food and Beverage manufacturing and Distribution, (iii) Specialty Manufacturing, and (iv) Business and Environmental Services industry.
+    Para[3]: One Rock currently has 16 portfolio companies (a select few of which are presented to the right) and has realised 11 investments since 2013. The fund has significant experience in corporate carve outs, having completed >10 historically. 
+    Para[4]: Fundraising
+    Para[5]: One Rock has raised 3 buyout funds and in Oct-25 announced the closing of Fund IV with $4bn capital. 
+    Para[6]: One Rock has consistently outperformed their fundraising target (e.g. Fund III target of $1.5bn closed at $2.0bn) off the back of solid returns. Fund I and Fund III have healthy net multiples >2.0x and IRR >25%
+    Para[7]: As of the final closing, One Rock manages more than $10bn of cumulative capital commitments.
+    Para[8]: Restructurings
+    Para[9]: The deal team is aware of 3 historical restructurings in the One Rock US portfolio, including Robertshaw (acquired in 2018), Nexeo Plastics (2019) and Flexsys (2021). 
+    Para[10]: Robertshaw, an appliance manufacturer, was acquired for $900m in 2018. CV-19 related supply chain issues hobbled the business and operational turnarounds failed, culminating in an LME transaction including uptiering of certain creditors which has been widely publicised. As such the deal team notes we should ensure tight documentation in place.
+    Para[11]: Nexeo plastics, a global plastic distributor and also impacted by the weaker macro, completed an A&E with creditors (considered a distressed exchange) in Jun-25.  
+    Para[12]: Flexsys, a supplier of rubber chemicals, saw weaker demand two product lines due to weaker macro. The company completed an exchange transaction in 2025, where they extended maturities and refinanced the capital structure.  
+  Shape[4]: name='Picture 11' type=PICTURE (13)
+  Shape[5]: name='Picture 13' type=PICTURE (13)
+  Shape[6]: name='Picture 15' type=PICTURE (13)
+  Shape[7]: name='Rectangle 16' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: Current Portfolio
+    Para[0]: Current Portfolio
+  Shape[8]: name='Table 4' type=TABLE (19)
+    [Table] 5 rows x 5 cols
+      Row 0: Fund Name || Value || Vintage || Net Multiple || IRR
+      Row 1: One Rock Capital Partners I || $0.5bn || 2013 || 2.71x || 26.7%
+      Row 2: One Rock Capital Partners II || $1.0bn || 2017 || 1.46x || 7.5%
+      Row 3: One Rock Capital Partners III || $2.0bn || 2021 || 2.00x || 31.4%
+      Row 4: One Rock Capital Partners IV || $4.0bn || 2025 || n/a || n/a
+
+================================================================================
+SLIDE 22
+================================================================================
+  Layout: 2_Title_and_Content-No_Arrow
+  Shapes on slide: 4
+  Shape[0]: name='Straight Connector 4' type=LINE (9)
+  Shape[1]: name='Title 1' type=PLACEHOLDER (14)
+    [TextFrame] full_text: Appendix V – Inside Information Disclaimer
+    Para[0]: Appendix V – Inside Information Disclaimer
+  Shape[2]: name='Content Placeholder 2' type=TEXT_BOX (17)
+    [TextFrame] full_text: This e-mail constitutes formal notice that you are in possession of Inside Information (as defined below) since the time and date recorded in this email. 
+Inside Information is “information of a precise nature, which has not been made public, relating, directly or indirectly, to one or more issuers or to one or more financial instruments, and which, if it were made public, would be likely to have a significant effect on the prices of those instruments or on the price of related derivative financial instruments”. 
+Please take this email as confirmation that you are now an insider in possession of Inside Information and therefore subject to a duty of confidentiality on a potential transaction involving International Flavors & Fragrances Inc. Receipt of this email constitutes your acknowledgment that you are now an insider. 
+You must not disclose any Inside Information to anyone within Ares (the “Firm”) (other than to those who will be subject to these restrictions) or outside this distribution list. Pursuant to the European Market Abuse Regulation you are prohibited from using, or attempting to use, the Inside Information to acquire or dispose of, whether for yourself or others, directly or indirectly, financial instruments relating to such Inside Information, or cancelling or amending existing orders in respect of those instruments.
+You are aware that you and the Firm may be liable for administrative and / or criminal penalties should you fail to comply with the above undertakings and restrictions.  These restrictions will continue until the Inside Information is made public or is otherwise no longer Inside Information within the meaning of applicable laws. However, it is ultimately your responsibility to assess whether the information you have received is Inside Information and when you cease to be in possession of Inside Information. 
+In addition to the information above, please see the Notice Regarding Data Privacy set forth at the end of this notice for important information about the processing of your personal data. 
+Should you have any queries, please contact the Compliance team at MarketSoundings@aresmgmt.com.
+This communication shall be governed by and construed in accordance with English law. 
+Notice Regarding Data Privacy
+You are hereby informed that your name has been recorded in the Ares insider list in relation to this transaction. Further, please note that the following personal information provided by you to us has been or may be recorded in the insider list in relation to the transaction and may be processed by the Firm for the purpose of  fulfilling its legal obligations under the European Market Abuse Regulation: details (including but not limited to first name, surname, date of birth and national identification numbers); Contact details, including telephone number(s) and home address; Company details (such as name, company address and e-mail address); Function title and reason for being insider; and Information on when you obtained Confidential Information which may constitute Inside Information and when you ceased to have access to such Inside Information, 
+In order to fulfill these obligations, this information may be shared by the Firm with the following recipients: The Firm’s legal advisors; Applicable regulatory authorities; and Storage service providers.
+The Firm may transfer your personal data to countries outside the EU/EEA. If the EU Commission has not decided that a country ensures an adequate level of protection for your personal data, then the Firm will use all reasonable endeavors to ensure that there are appropriate safeguards in place which provide adequate level of protection of your personal data as required by applicable data protection laws. This may include the use of intercompany or external data processing agreements based on EU approved Standard Contractual Clauses, EU-US Privacy Shield or such other mechanisms as have been recognized or approved by the relevant authorities from time to time. 
+We will store your personal data as long as legally required.  
+Below is a summary of the rights you have under European data protection legislation. The exercise of these rights is free of charge and you may exercise the rights by written application signed by you together with your name, address and a copy of your identification card using the following contact details: E-mail: AresPrivacy@aresmgmt.com  Phone: +44 20 7434 6400  Post: 10 New Burlington Street, London W1S 3BE, UK  Attention: General Counsel
+Note that the Firm will always make an assessment of a request to exercise a right to determine whether the request is valid. All rights listed below are not absolute and exceptions may apply. 
+In addition to the rights set forth below, you always have the right to lodge a complaint with a supervisory authority regarding the Firm’s processing of your personal data.
+Right of access. You are upon request entitled to receive a copy of your personal data that the Firm processes and also to obtain supplementary information about the Firm’s processing of your personal data.
+Right to rectification. You have the right to have your personal data corrected and/or completed if it is inaccurate and/or incomplete.
+Right to erasure. You have the right to request that the Firm erases your personal data without undue delay in the following circumstances: the personal data is no longer necessary in relation to the purposes for which they were collected or otherwise processed; you withdraw your consent to a processing activity and there is no other legal basis for the processing; you make a valid objection to the processing of your personal data; the personal data has been unlawfully processed; or the personal data has to be erased for compliance with a legal obligation.
+Right to restrict processing. You have the right to request restriction of the processing of your personal data in the following circumstances: the accuracy of the personal data is under examination; the processing is unlawful or is no longer needed for the purposes of the processing but you oppose the erasure of personal data and request restriction instead; the Firm no longer needs the personal data but you need the personal data for the establishment, exercise or defense of legal claims; or
+you have objected to the processing of your personal data and such objection is under verification.
+    Para[0]: This e-mail constitutes formal notice that you are in possession of Inside Information (as defined below) since the time and date recorded in this email. 
+    Para[1]: Inside Information is “information of a precise nature, which has not been made public, relating, directly or indirectly, to one or more issuers or to one or more financial instruments, and which, if it were made public, would be likely to have a significant effect on the prices of those instruments or on the price of related derivative financial instruments”. 
+    Para[2]: Please take this email as confirmation that you are now an insider in possession of Inside Information and therefore subject to a duty of confidentiality on a potential transaction involving International Flavors & Fragrances Inc. Receipt of this email constitutes your acknowledgment that you are now an insider. 
+    Para[3]: You must not disclose any Inside Information to anyone within Ares (the “Firm”) (other than to those who will be subject to these restrictions) or outside this distribution list. Pursuant to the European Market Abuse Regulation you are prohibited from using, or attempting to use, the Inside Information to acquire or dispose of, whether for yourself or others, directly or indirectly, financial instruments relating to such Inside Information, or cancelling or amending existing orders in respect of those instruments.
+    Para[4]: You are aware that you and the Firm may be liable for administrative and / or criminal penalties should you fail to comply with the above undertakings and restrictions.  These restrictions will continue until the Inside Information is made public or is otherwise no longer Inside Information within the meaning of applicable laws. However, it is ultimately your responsibility to assess whether the information you have received is Inside Information and when you cease to be in possession of Inside Information. 
+    Para[5]: In addition to the information above, please see the Notice Regarding Data Privacy set forth at the end of this notice for important information about the processing of your personal data. 
+    Para[6]: Should you have any queries, please contact the Compliance team at MarketSoundings@aresmgmt.com.
+    Para[7]: This communication shall be governed by and construed in accordance with English law. 
+    Para[8]: Notice Regarding Data Privacy
+    Para[9]: You are hereby informed that your name has been recorded in the Ares insider list in relation to this transaction. Further, please note that the following personal information provided by you to us has been or may be recorded in the insider list in relation to the transaction and may be processed by the Firm for the purpose of  fulfilling its legal obligations under the European Market Abuse Regulation: details (including but not limited to first name, surname, date of birth and national identification numbers); Contact details, including telephone number(s) and home address; Company details (such as name, company address and e-mail address); Function title and reason for being insider; and Information on when you obtained Confidential Information which may constitute Inside Information and when you ceased to have access to such Inside Information, 
+    Para[10]: In order to fulfill these obligations, this information may be shared by the Firm with the following recipients: The Firm’s legal advisors; Applicable regulatory authorities; and Storage service providers.
+    Para[11]: The Firm may transfer your personal data to countries outside the EU/EEA. If the EU Commission has not decided that a country ensures an adequate level of protection for your personal data, then the Firm will use all reasonable endeavors to ensure that there are appropriate safeguards in place which provide adequate level of protection of your personal data as required by applicable data protection laws. This may include the use of intercompany or external data processing agreements based on EU approved Standard Contractual Clauses, EU-US Privacy Shield or such other mechanisms as have been recognized or approved by the relevant authorities from time to time. 
+    Para[12]: We will store your personal data as long as legally required.  
+    Para[13]: Below is a summary of the rights you have under European data protection legislation. The exercise of these rights is free of charge and you may exercise the rights by written application signed by you together with your name, address and a copy of your identification card using the following contact details: E-mail: AresPrivacy@aresmgmt.com  Phone: +44 20 7434 6400  Post: 10 New Burlington Street, London W1S 3BE, UK  Attention: General Counsel
+    Para[14]: Note that the Firm will always make an assessment of a request to exercise a right to determine whether the request is valid. All rights listed below are not absolute and exceptions may apply. 
+    Para[15]: In addition to the rights set forth below, you always have the right to lodge a complaint with a supervisory authority regarding the Firm’s processing of your personal data.
+    Para[16]: Right of access. You are upon request entitled to receive a copy of your personal data that the Firm processes and also to obtain supplementary information about the Firm’s processing of your personal data.
+    Para[17]: Right to rectification. You have the right to have your personal data corrected and/or completed if it is inaccurate and/or incomplete.
+    Para[18]: Right to erasure. You have the right to request that the Firm erases your personal data without undue delay in the following circumstances: the personal data is no longer necessary in relation to the purposes for which they were collected or otherwise processed; you withdraw your consent to a processing activity and there is no other legal basis for the processing; you make a valid objection to the processing of your personal data; the personal data has been unlawfully processed; or the personal data has to be erased for compliance with a legal obligation.
+    Para[19]: Right to restrict processing. You have the right to request restriction of the processing of your personal data in the following circumstances: the accuracy of the personal data is under examination; the processing is unlawful or is no longer needed for the purposes of the processing but you oppose the erasure of personal data and request restriction instead; the Firm no longer needs the personal data but you need the personal data for the establishment, exercise or defense of legal claims; or
+    Para[20]: you have objected to the processing of your personal data and such objection is under verification.                 
+  Shape[3]: name='TextBox 3' type=TEXT_BOX (17)
+    [TextFrame] full_text: 22
+    Para[0]: 22
+
+================================================================================
+SLIDE 23
+================================================================================
+  Layout: Title_and_Content
+  Shapes on slide: 13
+  Shape[0]: name='Rectangle 62' type=AUTO_SHAPE (1)
+  Shape[1]: name='Straight Connector 3' type=LINE (9)
+  Shape[2]: name='Title 2' type=PLACEHOLDER (14)
+    [TextFrame] full_text: Model Output – Management Case
+    Para[0]: Model Output – Management Case
+  Shape[3]: name='TextBox 9' type=TEXT_BOX (17)
+    [TextFrame] full_text: Note: Forward SONIA curve modelled through the forecast.
+    Para[0]: Note: Forward SONIA curve modelled through the forecast. 
+  Shape[4]: name='Rectangle 35' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: Assumed Closing Nov-25.
+    Para[0]: Assumed Closing Nov-25.
+  Shape[5]: name='Picture 19' type=PICTURE (13)
+  Shape[6]: name='Rectangle 1' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: Mgmt. Case + Ares Ext.
+FY250-29F represents Management forecast, while FY30F-31F uses Ares assumptions of +3% revenue growth, stable GM and EBITDA margin. CF items use Ares assumptions as of FY29F in line with Management forecast as a % of revenues.
+Revenue is forecasted to increase by +8.0% CAGRFY25-29 , driven by the following assumptions:
+RPW growth of 3.6% p.a. through base price increases, B2C digital penetration and mix premiumisation;
+Volume growth in existing sites of c. 1.8% p.a., supported by B2C digital initiatives and B2B ramp-up; and
+Footprint expansion with +59 new sites added across the UK, Germany and DMI.
+Gross margin to remain stable over the period driven by ability to pass-through input costs.
+Adj. EBITDA (Pre-IFRS16) is expected to increase from €64.7m to €101.3m in FY29F, with margin improving by +4.5ppts, driven primarily by RPW-led revenue growth at existing sites, contributions from +59 sites, and operating leverage benefits. Underlying AUV and EBITDA assumptions for new sites are based on a 20-22% ROI at full maturity (Year 3).
+    Para[0]: Mgmt. Case + Ares Ext.
+    Para[1]: FY250-29F represents Management forecast, while FY30F-31F uses Ares assumptions of +3% revenue growth, stable GM and EBITDA margin. CF items use Ares assumptions as of FY29F in line with Management forecast as a % of revenues.
+    Para[2]: Revenue is forecasted to increase by +8.0% CAGRFY25-29 , driven by the following assumptions:
+    Para[3]: RPW growth of 3.6% p.a. through base price increases, B2C digital penetration and mix premiumisation;
+    Para[4]: Volume growth in existing sites of c. 1.8% p.a., supported by B2C digital initiatives and B2B ramp-up; and
+    Para[5]: Footprint expansion with +59 new sites added across the UK, Germany and DMI.
+    Para[6]: Gross margin to remain stable over the period driven by ability to pass-through input costs.
+    Para[7]: Adj. EBITDA (Pre-IFRS16) is expected to increase from €64.7m to €101.3m in FY29F, with margin improving by +4.5ppts, driven primarily by RPW-led revenue growth at existing sites, contributions from +59 sites, and operating leverage benefits. Underlying AUV and EBITDA assumptions for new sites are based on a 20-22% ROI at full maturity (Year 3).
+  Shape[7]: name='Rectangle 5' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: NWC remains minimal over the forecast.
+Maintenance capex to increase versus historical period to ensure the estate operates at an optimal level and avoids the need for future “catch-up capex”.
+Growth capex – New sites forecasts the addition of 59 sites over the forecast, comprising of (i) 17 UK greenfield sites co-located with retail partners with c. €1.5m capex per site, (ii) c. 30 acquisitions in Germany with c. €1.3m capex per site, and (iii) c. 12 sites in DMI with c. €0.75-0.90m capex per site.
+    Para[0]: NWC remains minimal over the forecast.
+    Para[1]: Maintenance capex to increase versus historical period to ensure the estate operates at an optimal level and avoids the need for future “catch-up capex”.
+    Para[2]: Growth capex – New sites forecasts the addition of 59 sites over the forecast, comprising of (i) 17 UK greenfield sites co-located with retail partners with c. €1.5m capex per site, (ii) c. 30 acquisitions in Germany with c. €1.3m capex per site, and (iii) c. 12 sites in DMI with c. €0.75-0.90m capex per site.
+  Shape[8]: name='Rectangle 6' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: DSCR is >2.2x over the forecast, improving to +3.0x in FY29F, with strong deleveraging of -0.3x p.a., giving us sufficient headroom over the forecast, with opening headroom at 35%.
+    Para[0]: DSCR is >2.2x over the forecast, improving to +3.0x in FY29F, with strong deleveraging of -0.3x p.a., giving us sufficient headroom over the forecast, with opening headroom at 35%.
+  Shape[9]: name='TextBox 7' type=TEXT_BOX (17)
+    [TextFrame] full_text: SM
+    Para[0]: SM
+  Shape[10]: name='Rectangle 15' type=AUTO_SHAPE (1)
+  Shape[11]: name='Picture 14' type=PICTURE (13)
+  Shape[12]: name='Rectangle 4' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: UPDATED OUTPUT ON NEXT SLIDE WITH EBITDAR
+    Para[0]: UPDATED OUTPUT ON NEXT SLIDE WITH EBITDAR
+
+================================================================================
+SLIDE 24
+================================================================================
+  Layout: Title and Content
+  Shapes on slide: 7
+  Shape[0]: name='Group 22' type=GROUP (6)
+    [Group shape — iterating children]
+    Shape[0.0]: name='Rectangle 13' type=AUTO_SHAPE (1)
+    Shape[0.1]: name='Rectangle 12' type=AUTO_SHAPE (1)
+    Shape[0.2]: name='Chart 10' type=CHART (3)
+      [Chart]
+        Chart type: COLUMN_CLUSTERED (51)
+        Has title: False
+          Series[0]: name=Revenue per site (€k)
+            Values: ['99.84379001280409', '114.8240506329114', '110.57907845579078', '114.91293833131802', '115.97306791569086', '110.63779527559055', '118.07969432314411', '125.87942477876106', '124.13273340832396', '138.1179906542056', '', '219.25133689839572', '192.93478260869566', '233.5164835164835', '251.04022191400833', '252.44072524407252', '269.72222222222223', '301.25']
+          Series[1]: name=Sites (#)
+            Values: ['781.0', '790.0', '803.0', '827.0', '854.0', '889.0', '916.0', '904.0', '889.0', '856.0', '', '748.0', '736.0', '728.0', '721.0', '717.0', '720.0', '720.0']
+          Category labels: ['2002A', '2003A', '2004A', '2005A', '2006A', '2007A', '2008A', '2009A', '2010A', '2011A', '2012A-18A', '2019A', '2020A', '2021A', '2022A', '2023A', '2024A', '2025O']
+    Shape[0.3]: name='Equals 11' type=AUTO_SHAPE (1)
+    Shape[0.4]: name='Rectangle 14' type=AUTO_SHAPE (1)
+      [TextFrame] full_text: GFC (’07-’08)
+      Para[0]: GFC (’07-’08)
+    Shape[0.5]: name='Rectangle 15' type=AUTO_SHAPE (1)
+      [TextFrame] full_text: Covid-19 (’20)
+      Para[0]: Covid-19 (’20)
+  Shape[1]: name='Title 1' type=TEXT_BOX (17)
+    [TextFrame] full_text: Appendix II – Long Term Financial Overview (Visual)
+    Para[0]: Appendix II – Long Term Financial Overview (Visual)
+  Shape[2]: name='TextBox 4' type=TEXT_BOX (17)
+    [TextFrame] full_text: SM
+    Para[0]: SM
+  Shape[3]: name='Rectangle 2' type=AUTO_SHAPE (1)
+    [TextFrame] full_text: TBU
+    Para[0]: TBU
+  Shape[4]: name='Chart 20' type=CHART (3)
+    [Chart]
+      Chart type: COLUMN_CLUSTERED (51)
+      Has title: False
+        Series[0]: name=Group Revenue
+          Values: ['71.484', '73.403', '78.808', '77.978', '90.711', '88.795', '95.033', '99.041', '98.357', '108.161', '113.795', '110.354', '118.229', '', '164.0', '142.0', '170.0', '181.0', '181.0', '194.2', '216.9']
+        Series[1]: name=Adj. EBITDA
+          Values: ['24.833', '28.56', '30.894', '31.077', '38.908', '37.334', '40.025', '38.851', '37.135', '37.57', '35.082', '33.028000000000006', '40.755', '', '43.0', '34.0', '52.0', '58.0', '55.0', '59.49999999999997', '64.69999999999999']
+        Series[2]: name=% Margin
+          Values: ['0.34739242347938', '0.38908491478549917', '0.39201603898081405', '0.39853548436738573', '0.428922622394197', '0.4204516020046174', '0.4211694884934707', '0.3922718874001676', '0.37755319906056506', '0.3473525577611154', '0.30829122544927284', '0.29929137140475204', '0.3447123802112849', '', '0.2621951219512195', '0.23943661971830985', '0.3058823529411765', '0.32044198895027626', '0.30386740331491713', '0.30638516992790926', '0.29829414476717375']
+        Category labels: ['1999A', '2000A', '2001A', '2002A', '2003A', '2004A', '2005A', '2006A', '2007A', '2008A', '2009A', '2010A', '2011A', '2012A-18A', '2019A', '2020A', '2021A', '2022A', '2023A', '2024A', '2025O']
+  Shape[5]: name='Equals 21' type=AUTO_SHAPE (1)
+  Shape[6]: name='Group 3' type=GROUP (6)
+    [Group shape — iterating children]
+    Shape[6.0]: name='Chart 23' type=CHART (3)
+      [Chart]
+        Chart type: COLUMN_CLUSTERED (51)
+        Has title: False
+          Series[0]: name=Group Revenue
+            Values: ['71.484', '73.403', '78.808', '77.978', '90.711', '88.795', '95.033', '99.041', '98.357', '108.161', '113.795', '110.354', '118.229', '', '164.0', '142.0', '170.0', '181.0', '181.0', '194.2', '216.9']
+          Series[1]: name=Adj. EBITDA
+            Values: ['24.833', '28.56', '30.894', '31.077', '38.908', '37.334', '40.025', '38.851', '37.135', '37.57', '35.082', '33.028000000000006', '40.755', '', '43.0', '34.0', '52.0', '58.0', '55.0', '59.49999999999997', '64.69999999999999']
+          Series[2]: name=% Margin
+            Values: ['0.34739242347938', '0.38908491478549917', '0.39201603898081405', '0.39853548436738573', '0.428922622394197', '0.4204516020046174', '0.4211694884934707', '0.3922718874001676', '0.37755319906056506', '0.3473525577611154', '0.30829122544927284', '0.29929137140475204', '0.3447123802112849', '', '0.2621951219512195', '0.23943661971830985', '0.3058823529411765', '0.32044198895027626', '0.30386740331491713', '0.30638516992790926', '0.29829414476717375']
+          Category labels: ['1999A', '2000A', '2001A', '2002A', '2003A', '2004A', '2005A', '2006A', '2007A', '2008A', '2009A', '2010A', '2011A', '2012A-18A', '2019A', '2020A', '2021A', '2022A', '2023A', '2024A', '2025O']
+    Shape[6.1]: name='Equals 1' type=AUTO_SHAPE (1)
+
+================================================================================
+EXTRACTION COMPLETE
+================================================================================

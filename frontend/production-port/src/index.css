@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Newsreader:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap');
+
+@import './styles/ares.css';
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  background: var(--bg, #f4f5f7);
+}
+
+#root { min-height: 100vh; }
+
+/* The app is always in the Refined direction */
+#root > .ares-root,
+#root {
+  /* nothing — variables come from .ares-root in ares.css */
+}
+
+.tabular { font-variant-numeric: tabular-nums; }
